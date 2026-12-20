@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Semana en Madrid · Plan</title>
+<style>
+  :root{--red:#b3262e;--bg:#f4f1ec;--card:#fff;--line:#e3ddd3;--txt:#2b2b2b;--mut:#6b6b6b;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font-family:Arial,Helvetica,sans-serif;line-height:1.5}
+  header{background:var(--red);color:#fff;padding:28px 20px 20px}
+  header .in{max-width:760px;margin:0 auto}
+  header small{letter-spacing:1px;text-transform:uppercase;opacity:.85;font-size:12px}
+  header h1{margin:6px 0 4px;font-size:26px}
+  header p{margin:0;font-size:14px;opacity:.9}
+  nav{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:5}
+  nav .in{max-width:760px;margin:0 auto;display:flex;overflow-x:auto}
+  nav button{flex:0 0 auto;border:0;background:none;padding:14px 16px;font-size:14px;cursor:pointer;color:var(--mut);border-bottom:3px solid transparent;white-space:nowrap}
+  nav button[aria-selected="true"]{color:var(--red);border-bottom-color:var(--red);font-weight:bold}
+  main{max-width:760px;margin:0 auto;padding:20px 16px 40px}
+  section[hidden]{display:none}
+  h2{font-size:18px;margin:0 0 14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 18px;margin-bottom:14px}
+  .card h3{margin:0 0 6px;font-size:17px}
+  .tag{display:inline-block;padding:2px 10px;background:#f4e3e4;color:#8a1c22;border-radius:12px;font-size:12px;margin-bottom:10px}
+  .row{display:flex;gap:10px;font-size:14px;margin-bottom:5px}
+  .row .ic{width:22px;flex:0 0 22px}
+  a{color:var(--red)}
+  .sub{font-weight:bold;font-size:14px;margin:14px 0 4px}
+  .card ul{margin:0;padding-left:20px;font-size:14px}
+  .card li{margin-bottom:3px}
+  .alt{border-left:4px solid var(--red);background:#fffdf9}
+  .badge{display:inline-block;margin-bottom:8px;padding:3px 10px;background:#fbeaea;color:#8a1c22;border-radius:6px;font-size:12px;font-weight:bold}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .box{background:#faf7f2;border:1px solid var(--line);border-radius:6px;padding:10px 12px;font-size:13px}
+  @media(max-width:560px){.two{grid-template-columns:1fr}}
+  .note{margin-top:14px;padding:10px 12px;background:#fff7e0;border:1px solid #f0dca0;border-radius:6px;font-size:13px}
+  .empty{color:var(--mut);font-size:14px;border:1px dashed var(--line);border-radius:8px;padding:18px;text-align:center}
+</style>
+</head>
+<body>
+
+<header><div class="in">
+  <small>Plan de visita</small>
+  <h1>Una semana en Madrid</h1>
+  <p>[Fechas: del __ al __ de ______] · 🏨 [Alojamiento / zona] · 🚇 [Metro más cercano]</p>
+</div></header>
+
+<nav><div class="in" role="tablist">
+  <button role="tab" aria-selected="true" data-tab="comer">🍽️ Restaurantes</button>
+  <button role="tab" aria-selected="false" data-tab="visitas">🏛️ Visitas y museos</button>
+  <button role="tab" aria-selected="false" data-tab="ocio">🍸 Copas y ocio</button>
+  <button role="tab" aria-selected="false" data-tab="compras">🛍️ Compras</button>
+  <button role="tab" aria-selected="false" data-tab="info">ℹ️ Info útil</button>
+</div></nav>
+
+<main>
+
+<section id="comer">
+  <h2>Restaurantes</h2>
+  <!-- FICHA DE RESTAURANTE (copiar una por sitio) -->
+  <div class="card">
+    <h3>1. Can Punyetes</h3>
+    <span class="tag">Cocina catalana · Brasa</span>
+    <div class="row"><span class="ic">📍</span><span>Calle de los Señores de Luzón, 5 · 28013 Madrid (zona Austrias, junto a la Plaza de la Villa)</span></div>
+    <div class="row"><span class="ic">🗺️</span><span><a href="https://maps.app.goo.gl/2fD6XnoyzPA4mHEu8">Ver en Google Maps</a></span></div>
+    <div class="row"><span class="ic">🚇</span><span><strong>Ópera</strong> (L2, L5 y ramal R), a pocos minutos andando</span></div>
+    <div class="row"><span class="ic">🕒</span><span>Todos los días 13:00–16:00 · Cenas 20:00–23:00 (domingo solo comidas)</span></div>
+    <div class="row"><span class="ic">💶</span><span>Unos 20–30 € por persona según lo que se pida</span></div>
+    <div class="row"><span class="ic">📞</span><span>+34 915 42 09 21 · conviene reservar por teléfono</span></div>
+
+    <div class="sub">⭐ Lo que no te puedes perder</div>
+    <ul>
+      <li><strong>Calçots con salsa romesco</strong> (a la brasa, solo en temporada: noviembre–abril)</li>
+      <li><strong>Pan con tomate</strong> (pa amb tomàquet / “pan tumaca”), también en tostas con jamón, paté o longaniza seca</li>
+      <li><strong>Caracoles a la llauna</strong> con alioli</li>
+      <li><strong>Escalivada</strong> (pimiento rojo, berenjena y cebolla asados: lo que buscas de los pimientos asados catalanes)</li>
+      <li><strong>Butifarra catalana</strong> y surtido de butifarras (con mongetes / judías blancas)</li>
+      <li><strong>Longaniza seca</strong> (embutido curado parecido al fuet; la sirven en tosta con pan con tomate)</li>
+    </ul>
+
+    <div class="sub">También piden mucho</div>
+    <ul>
+      <li>Sobrasada (otro embutido para untar, muy típico)</li>
+      <li>Carnes a la brasa: tira de asado, entraña, conejo, codornices</li>
+      <li>Esqueixada de bacalao y xató</li>
+      <li>Postres: crema catalana casera, tarta de castañas, mel i mató</li>
+    </ul>
+
+    <div class="note">⚠️ <strong>Ojo:</strong> el <strong>fuet</strong> como tal no lo he visto en la carta ni en las reseñas; la longaniza seca es lo más parecido, y si quieren fuet conviene preguntar. También hay quien se ha encontrado sin caracoles ese día: mejor preguntar antes. Las opiniones están divididas (Tripadvisor 3,4 · Google 4,2): casi todos alaban los calçots, la butifarra y la crema catalana, y las quejas son por el ruido y el servicio cuando va lleno. Existe otro local de la misma marca en Calle San Agustín, 9 (Metro Banco de España / Antón Martín); comprueba que reservas en el de Señores de Luzón.</div>
+  </div>
+  <div class="card">
+    <h3>2. Casa Hortensia Restaurante &amp; Sidrería</h3>
+    <span class="tag">Cocina asturiana · Sidra</span>
+    <div class="row"><span class="ic">📍</span><span>Calle de la Farmacia, 2 · 28004 Madrid (Chueca / Justicia). Está en el edificio del Centro Asturiano: se sube en ascensor, comedor en la 2.ª planta y sidrería en la 3.ª</span></div>
+    <div class="row"><span class="ic">🗺️</span><span><a href="https://maps.app.goo.gl/oqGZGhNwrmmodiMC9">Ver en Google Maps</a></span></div>
+    <div class="row"><span class="ic">🚇</span><span><strong>Tribunal</strong> (L1 y L10), 4 min andando · <strong>Chueca</strong> (L5), 5 min · Gran Vía, 8 min</span></div>
+    <div class="row"><span class="ic">🕒</span><span>Lunes a sábado 13:00–00:00 · Domingo 13:00–17:00 aprox. Sábados, domingos y festivos las comidas van en dos turnos (13:00–15:15 y 15:30 en adelante)</span></div>
+    <div class="row"><span class="ic">💶</span><span>Unos 30–50 € por persona en el comedor; la sidrería suele salir algo más barata</span></div>
+    <div class="row"><span class="ic">📞</span><span>+34 915 39 00 90 · <a href="https://grupoardosa.es/reservas-casa-hortensia/">Reservar online</a></span></div>
+
+    <div class="sub">🪑 Dónde sentarse</div>
+    <div class="two">
+      <div class="box"><strong>Comedor (2.ª planta)</strong><br>Más formal y tranquilo, salones amplios, con la carta del restaurante (fabada, fabes con almejas, pote, pescados y carnes). Mejor para una comida larga o en grupo. Conviene reservar, sobre todo fines de semana.</div>
+      <div class="box"><strong>Sidrería (3.ª planta)</strong><br>Más informal. En las mesas altas y la barra se sirve la <em>carta de sidrería</em> (raciones: chorizo a la sidra, pastel de cabracho, callos, cachopo…), sin reserva y con cocina sin cortes de lunes a sábado. En el comedor de esa misma planta se sirve la carta del restaurante. <em>Pendiente de confirmar si la fabada está en la carta de la barra.</em></div>
+    </div>
+
+    <div class="sub">⭐ Lo que no te puedes perder</div>
+    <ul>
+      <li><strong>Fabada asturiana</strong> (su plato estrella; con una ración comen dos personas)</li>
+      <li><strong>Fabes con almejas</strong></li>
+      <li><strong>Cachopo</strong> (enorme: para compartir)</li>
+      <li><strong>Chorizo a la sidra</strong> (ración de la carta de sidrería, para pedir en la barra o las mesas altas de la 3.ª planta; en el comedor de la 2.ª no consta en la carta que he visto, así que conviene preguntar)</li>
+      <li><strong>Queso cabrales</strong> (en tabla o en croquetas)</li>
+      <li><strong>Tortilla de la casa</strong> (fría, de atún, cebolla y tomate; muy comentada en la sidrería)</li>
+      <li><strong>Sidra natural</strong> escanciada, con la botella para compartir</li>
+      <li><strong>Arroz con leche</strong> casero de postre</li>
+    </ul>
+
+    <div class="sub">También piden mucho</div>
+    <ul>
+      <li>Merluza (a la romana o a la sidra) y lubina</li>
+      <li>Pote asturiano, fabes con perdiz y pulpo a la gallega</li>
+      <li>Croquetas, flores de alcachofa a la parrilla, gambas al ajillo y piparras en tempura</li>
+      <li>Embutido: jamón ibérico en la carta; el choricillo picante aparece en sus menús de grupo, por si les tira el estilo fuet</li>
+      <li>Postres: leche frita, tarta de queso</li>
+    </ul>
+
+    <div class="note">⚠️ <strong>Ojo:</strong> las raciones son muy grandes, así que conviene pedir media ración o compartir y ir pidiendo poco a poco. Los precios han subido (hay quien cita la fabada sobre 25 € y el cachopo cerca de 45 €) y algunas reseñas recientes se quejan de los turnos y del servicio cuando va lleno. Aun así tiene Google 4,3 y Tripadvisor 4,0, con la fabada y las fabes con almejas casi siempre muy bien valoradas. El pan (rosca) y el cabrales de entrada a veces se cobran: si no los quieres, pide que los retiren. <strong>Fechas de Navidad:</strong> el 24 y el 31 de diciembre solo atienden pedidos hasta las 14:30; el 25 de diciembre y el 1 de enero, solo comidas.</div>
+  </div>
+  <div class="card">
+    <h3>3. Pulpería Casa Lampazas</h3>
+    <span class="tag">Cocina gallega · Pulpo y producto del mar</span>
+    <div class="row"><span class="ic">📍</span><span>Calle de Núñez de Balboa, 105 · 28006 Madrid (barrio de Salamanca). Local amplio en varias plantas, con un gran salón en la planta de abajo</span></div>
+    <div class="row"><span class="ic">🗺️</span><span><a href="https://maps.app.goo.gl/in5QGzMK5VPYSeaX7">Ver en Google Maps</a></span></div>
+    <div class="row"><span class="ic">🚇</span><span><strong>Núñez de Balboa</strong> (L5 y L9), a pocos minutos andando</span></div>
+    <div class="row"><span class="ic">🕒</span><span>Todos los días 12:30–00:00 (en Navidad puede variar)</span></div>
+    <div class="row"><span class="ic">💶</span><span>Precio alto: el restaurante indica 47 € de media, pero lo habitual con pulpo, algo de marisco y vino es 50–70 € por persona</span></div>
+    <div class="row"><span class="ic">📞</span><span>+34 913 54 41 95 · se puede reservar desde Google Maps y TheFork</span></div>
+
+    <div class="sub">⭐ Lo que no te puedes perder</div>
+    <ul>
+      <li><strong>Pulpo a feira</strong> (29,80 € la ración, 48 € la doble): lo cuecen a la vista en caldero de cobre, y es el plato por el que más se viene</li>
+      <li><strong>Tortilla de Betanzos</strong> <em>(no la he visto en la carta publicada: confirmar)</em></li>
+      <li><strong>Navajas a la plancha</strong> (25 €)</li>
+      <li><strong>Almejas a la marinera</strong> (unos 35 € según una reseña reciente)</li>
+      <li><strong>Zamburiñas a la plancha</strong> (25 €)</li>
+      <li><strong>Mejillones al vapor</strong> (17 €)</li>
+      <li><strong>Pimientos del padrón</strong> (14 €)</li>
+      <li><strong>Empanada gallega casera</strong> (15 €)</li>
+      <li><strong>Carne de rubia gallega</strong>: entrecot (32 €) y steak tartar (34 €)</li>
+      <li><strong>Lubina a la sal</strong> <em>(en la carta publicada solo veo lubina en las reseñas, no “a la sal”: confirmar)</em></li>
+      <li><strong>Arroz caldoso negro de chipirones</strong></li>
+      <li><strong>Plato Casa Lampazas</strong> (19 €): huevos fritos de corral, <strong>zorza de Lugo</strong> y patatas fritas. Es el embutido gallego adobado, por si les gusta el estilo fuet</li>
+    </ul>
+
+    <div class="sub">También piden mucho</div>
+    <ul>
+      <li><strong>Pulpo a la brasa</strong> (29,80 €)</li>
+      <li>Marisco: ostras gallegas (5,50 € la unidad), gamba roja del Mediterráneo, cigala, carabineros y bogavante con huevos y patatas</li>
+      <li>Lenguado y otros pescados del día</li>
+      <li>Croquetas de gamba roja (19 €) y de jamón de Jabugo (18 €), ensaladilla rusa (17 €)</li>
+      <li>Rabo de toro estofado (26 €) y lacón gallego con pimientos del Bierzo (22 €)</li>
+      <li>Postres: torrija en pan de brioche, tarta de Santiago, tarta de queso</li>
+    </ul>
+
+    <div class="note">⚠️ <strong>Ojo:</strong> es de los más caros de la lista y las opiniones coinciden en que la calidad del producto es muy alta, pero algunas raciones se quedan cortas para lo que cuestan. El pan gallego se cobra aparte (unos 4 €) y alguien comenta ruido con el local lleno. Es un restaurante nuevo (abrió en 2025), con Google 4,8 y TheFork 9,4. Los precios vienen de su carta 2026 en TheFork; el pulpo y el marisco al peso pueden subir la cuenta rápido, así que conviene preguntar el precio antes de pedir.</div>
+  </div>
+  <div class="card alt">
+    <div class="badge">🔁 Alternativa a Casa Lampazas (si no hay mesa)</div>
+    <h3>3b. Garelos · La Bodega de Garelos</h3>
+    <span class="tag">Taberna gallega · Precio más ajustado</span>
+    <div class="row"><span class="ic">📍</span><span>Calle del Monte Esquinza, 26 · 28010 Madrid (Chamberí / Almagro)</span></div>
+    <div class="row"><span class="ic">🗺️</span><span><a href="https://maps.app.goo.gl/BXMA2SiFzPhBA16T8">Ver en Google Maps</a></span></div>
+    <div class="row"><span class="ic">🚇</span><span>Zona <strong>Alonso Martínez</strong> (L4, L5 y L10) y <strong>Rubén Darío</strong> (L5), a unos minutos andando <em>(aprox.; confirmar al reservar)</em></span></div>
+    <div class="row"><span class="ic">🕒</span><span>Martes a sábado 12:30–16:00 y 20:30–23:00 · <strong>Domingo y lunes cerrado</strong></span></div>
+    <div class="row"><span class="ic">💶</span><span>Unos 30–45 € por persona (ellos hablan de 35 € de ticket medio)</span></div>
+    <div class="row"><span class="ic">📞</span><span>+34 917 02 76 62 · reserva también en <a href="https://www.garelos.es/">garelos.es</a></span></div>
+
+    <div class="sub">⭐ Casi todo lo que buscabais en Lampazas está aquí</div>
+    <ul>
+      <li><strong>Tortilla de Betanzos</strong>, su especialidad (poco cuajada, con o sin cebolla)</li>
+      <li><strong>Pulpo á feira</strong> (en torno a 20 €, con cachelos algo más)</li>
+      <li><strong>Navajas a la plancha</strong>, <strong>almejas a la marinera</strong>, <strong>zamburiñas</strong> y <strong>mejillones al vapor</strong></li>
+      <li><strong>Pimientos de padrón</strong> y <strong>empanada gallega</strong> (de zamburiñas o de xoubas)</li>
+      <li><strong>Carne de ternera gallega</strong>: croca de ternera y cañón de Sanchón (guiso de ternera)</li>
+      <li>Merluza a la gallega o a la plancha (no he visto lubina a la sal en su carta)</li>
+      <li>Tarta de queso casera, muy elogiada</li>
+    </ul>
+
+    <div class="note">⚠️ <strong>Ojo:</strong> <strong>cierra domingo y lunes</strong>, así que ese día no sirve de alternativa. El local es pequeño y con ruido cuando va lleno, y es mejor reservar. Los precios de los platos son de la carta de la sede de Eduardo Dato, que puede variar un poco entre locales. <strong>Otras sedes del grupo (por si esta está llena):</strong> Paseo de Eduardo Dato, 5 (+34 910 58 89 56, abre también el domingo a mediodía), Calle Zurbano, 34 (+34 915 28 68 99) y el Furancho de Calle del Españoleto, 11 (+34 915 55 10 88). Todas están en Chamberí, a pocas calles unas de otras.</div>
+  </div>
+  <div class="card">
+    <h3>4. La Bola</h3>
+    <span class="tag">Cocido madrileño · Taberna desde 1870</span>
+    <div class="row"><span class="ic">📍</span><span>Calle de la Bola, 5 · 28013 Madrid (junto a la Plaza de Oriente y el Palacio Real)</span></div>
+    <div class="row"><span class="ic">🗺️</span><span><a href="https://maps.app.goo.gl/aFMNRQboJBNkWBK58">Ver en Google Maps</a></span></div>
+    <div class="row"><span class="ic">🚇</span><span><strong>Ópera</strong> (L2, L5 y ramal R) y <strong>Santo Domingo</strong> (L2), a pocos minutos andando</span></div>
+    <div class="row"><span class="ic">🕒</span><span>Comidas, de 13:00 a 16:00 (cenas: confirmar, no todas las fuentes coinciden)</span></div>
+    <div class="row"><span class="ic">💶</span><span>Cocido 26 € en su carta oficial; con bebida, postre o entrantes, entre 30 y 35 € por persona</span></div>
+    <div class="row"><span class="ic">📞</span><span>+34 915 47 69 30 · <a href="https://reserve.dish.co/269423">Reservar online</a> (mejor con unos días de antelación)</span></div>
+
+    <div class="sub">⭐ Lo que no te puedes perder</div>
+    <ul>
+      <li><strong>Cocido madrileño en puchero de barro individual</strong>, cocinado sobre brasas de encina. Es lo que lo hace distinto de los demás</li>
+      <li>Se come en vuelcos: primero los fideos con el caldo, luego los garbanzos, la verdura y las carnes (chorizo, tocino, morcilla…)</li>
+      <li><strong>Buñuelos de manzana</strong> de postre</li>
+    </ul>
+
+    <div class="sub">También piden mucho</div>
+    <ul>
+      <li>Callos a la madrileña y cordero lechal asado</li>
+      <li>Croquetas (14 €, algo caras para lo que son) y merluza de la casa</li>
+      <li>Hay cocido para celíacos, con fideos y pan sin gluten</li>
+    </ul>
+
+    <div class="note">⚠️ <strong>Ojo:</strong> las raciones son enormes, así que mejor no pedir entrante. Las mesas están muy juntas y va mucho turista. Hay reseñas antiguas que dicen que solo aceptaban efectivo: <strong>confirmar si aceptan tarjeta</strong>. Tiene Google 4,2 (más de 8.000 reseñas), pero la asociación de cocido le da un 7,0 sobre 10.</div>
+  </div>
+
+  <div class="card alt">
+    <div class="badge">🔁 Alternativa 1 a La Bola</div>
+    <h3>4b. Casa Maravillas</h3>
+    <span class="tag">Cocido madrileño · Taberna castiza</span>
+    <div class="row"><span class="ic">📍</span><span>Calle de Jorge Juan, 54, esquina con Príncipe de Vergara · 28001 Madrid (barrio de Salamanca, a unos 200 m del Retiro)</span></div>
+    <div class="row"><span class="ic">🗺️</span><span><a href="https://www.google.com/maps/search/?api=1&amp;query=Casa+Maravillas+Calle+de+Jorge+Juan+54+Madrid">Ver en Google Maps</a></span></div>
+    <div class="row"><span class="ic">🚇</span><span><strong>Príncipe de Vergara</strong> (L2 y L9)</span></div>
+    <div class="row"><span class="ic">🕒</span><span>Lunes a sábado 12:00–24:00 · Domingo 12:00–17:00. El cocido se sirve todos los días</span></div>
+    <div class="row"><span class="ic">💶</span><span>Cocido: 28 € en la Ruta del Cocido 2026 (hace unos años costaba 18–22 €). Cuenta con bebida y postre: unos 35–40 € por persona</span></div>
+    <div class="row"><span class="ic">📞</span><span>+34 915 77 74 77 · info@casamaravillas.es · <a href="https://www.casamaravillas.es/">Reservar en su web</a></span></div>
+
+    <div class="sub">⭐ Lo que no te puedes perder</div>
+    <ul>
+      <li><strong>Cocido en tres vuelcos</strong>: caldo con fideo fino, garbanzos con verduras y carnes (magro, vaca, gallina, morcilla, chorizo, tocino, oreja…) y se puede repetir</li>
+      <li><strong>Callos a la madrileña</strong> y <strong>tortilla con callos</strong></li>
+    </ul>
+
+    <div class="sub">También piden mucho</div>
+    <ul>
+      <li>Caracoles camperos, croquetas y oreja a la plancha</li>
+      <li>Vermut de grifo en la barra o la terraza, con aperitivo</li>
+      <li>Postres: torrijas y tiramisú</li>
+    </ul>
+
+    <div class="note">⚠️ <strong>Ojo:</strong> las opiniones son más desiguales: Google 4,1, Tripadvisor 3,5–3,6, y la asociación del cocido le da 5,1 sobre 10. Hay quien lo califica de excelente y quien se queja de carne dura o fría y de servicio irregular. Es un local bonito (antigua Casa Puebla, con suelo original), con comedor arriba y abajo.</div>
+  </div>
+
+  <div class="card alt">
+    <div class="badge">🔁 Alternativa 2 a La Bola</div>
+    <h3>4c. Casa Carola</h3>
+    <span class="tag">Solo cocido · Barra libre de tres vuelcos</span>
+    <div class="row"><span class="ic">📍</span><span>Calle de Padilla, 54 · 28006 Madrid (barrio de Salamanca, entre General Pardiñas y General Díaz Porlier)</span></div>
+    <div class="row"><span class="ic">🗺️</span><span><a href="https://www.google.com/maps/search/?api=1&amp;query=Casa+Carola+Calle+de+Padilla+54+Madrid">Ver en Google Maps</a></span></div>
+    <div class="row"><span class="ic">🚇</span><span><strong>Lista</strong> (L4), <strong>Diego de León</strong> (L4, L5 y L6) o <strong>Núñez de Balboa</strong> (L5 y L9)</span></div>
+    <div class="row"><span class="ic">🕒</span><span>Comidas, de 13:00 a 16:00. En verano cierran. Algunas fuentes citan cenas de “sobras” los viernes y sábados</span></div>
+    <div class="row"><span class="ic">💶</span><span><strong>32,90 € por persona, precio fijo</strong>: copa de cava, croqueta, cocido sin límite, pan, postre, café y chupito. Conviene confirmar qué bebida entra</span></div>
+    <div class="row"><span class="ic">📞</span><span>+34 914 01 94 08 · imprescindible reservar</span></div>
+
+    <div class="sub">⭐ Lo que no te puedes perder</div>
+    <ul>
+      <li><strong>Cocido de tres vuelcos con repetición libre</strong>: sopa de fideos, garbanzos segovianos de cosecha propia, patata y verdura</li>
+      <li><strong>Las carnes</strong>: morcillo de añojo, pollo, chorizo de sarta, morcilla casera, tocino ibérico, codillo de jamón y hueso de caña</li>
+      <li>La croqueta de cocido de bienvenida</li>
+    </ul>
+
+    <div class="sub">También conviene saber</div>
+    <ul>
+      <li>Solo sirven cocido: no es sitio para quien no lo quiera</li>
+      <li>Preparan cocido para celíacos</li>
+      <li>Fines de semana con dos turnos, y también hay cocido para llevar</li>
+    </ul>
+
+    <div class="note">⚠️ <strong>Ojo:</strong> el local es pequeño, con mesas muy juntas, y <strong>no es accesible en silla de ruedas</strong>. Es difícil conseguir mesa, así que hay que reservar con antelación. Es de las opciones mejor valoradas: la asociación le da 8,3 sobre 10 y las reseñas rondan el 9,4. Si no comes mucho, el precio fijo puede no compensar.</div>
+  </div>
+  <div class="card">
+    <h3>5. Los Arroces de Segis</h3>
+    <span class="tag">Arrocería · Cocina alicantina y murciana · Arroces a la leña</span>
+    <div class="row"><span class="ic">📍</span><span>Calle de la Infanta Mercedes, 109 · 28020 Madrid (Tetuán, detrás de los juzgados de Plaza de Castilla)</span></div>
+    <div class="row"><span class="ic">🗺️</span><span><a href="https://maps.app.goo.gl/fB6C1NWugFP8QxJt7">Ver en Google Maps</a></span></div>
+    <div class="row"><span class="ic">🚇</span><span><strong>Valdeacederas</strong> (L1), a unos 150 m. También <strong>Plaza de Castilla</strong> (L1, L9, L10), a pie</span></div>
+    <div class="row"><span class="ic">🕒</span><span>Comidas, todos los días de 13:30 a 16:00 aprox. Algunas fuentes añaden cenas jueves–sábado: <em>confirmar</em></span></div>
+    <div class="row"><span class="ic">💶</span><span><strong>Menú cerrado</strong>: entre 38 y 41 € por persona según reseñas recientes (un listado lo da a 39,90 €). Incluye entrantes, arroz, postre y bebida (agua, refrescos y cerveza según opiniones)</span></div>
+    <div class="row"><span class="ic">📞</span><span>+34 915 71 56 22 · reservar</span></div>
+
+    <div class="sub">⭐ Lo que no te puedes perder</div>
+    <ul>
+      <li><strong>Arroz con bogavante</strong></li>
+      <li><strong>Arroz negro con sepia</strong></li>
+      <li><strong>Arroz de marisco pelado</strong></li>
+      <li><strong>Arroz con conejo y caracoles</strong> (estilo murciano, a la leña)</li>
+      <li><strong>Entrantes del menú</strong>: queso y fuet, ensaladilla rusa, pan a la brasa con ajo, tomate, aceitunas y alioli</li>
+    </ul>
+
+    <div class="sub">También piden mucho</div>
+    <ul>
+      <li>Arroz de verduras con magra</li>
+      <li>Arroz de pollo</li>
+      <li>Flan de huevo casero de postre</li>
+      <li>Se puede cambiar el arroz por carne con suplemento</li>
+    </ul>
+
+    <div class="note">⚠️ <strong>Ojo:</strong> es <strong>menú cerrado</strong>, no se pide a la carta, así que se paga por los entrantes aunque solo quieras arroz. En grupos grandes suelen limitar a dos tipos de arroz por mesa, así que conviene decidirlo antes. Hay quejas de ruido, servicio lento y de que meten prisa para liberar la mesa. Google 3,9–4,1, aunque quien sabe de arroces lo suele valorar mucho. Acepta tarjeta y es accesible en silla de ruedas. Hay otro local, Los Arroces de Segis 2, en Rosario Pino, 18.</div>
+  </div>
+
+  <h2 style="margin-top:28px">Aperitivo o comida en el Lago de la Casa de Campo</h2>
+
+  <div class="card">
+    <h3>El Urogallo · Casa de Campo <small>(junto al lago)</small></h3>
+    <span class="tag">Cocina tradicional de origen asturiano · tapas y raciones · parrilla · desde 1996</span>
+    <div class="row"><span class="ic">📍</span><span>Paseo de la Puerta del Ángel, s/n (Google: nº 14) · 28011 Madrid · terraza con vistas al lago y salón climatizado con cristalera</span></div>
+    <div class="row"><span class="ic">🗺️</span><span><a href="https://www.google.com/maps/search/?api=1&amp;query=El+Urogallo+Casa+de+Campo+Paseo+de+la+Puerta+del+%C3%81ngel+Madrid">Ver en Google Maps</a> (enlace de búsqueda)</span></div>
+    <div class="row"><span class="ic">🚇</span><span>Cerca de <strong>Lago</strong> (L10), a unos 300 m del lago según Tripadvisor <em>(confirmar)</em>. Hay aparcamiento gratuito</span></div>
+    <div class="row"><span class="ic">🕒</span><span>Las fuentes no coinciden: su web da lun–sáb 12:00–00:00 y domingo 9:00–23:30; otras páginas, desde las 9:00. <em>Confirmar llamando</em></span></div>
+    <div class="row"><span class="ic">💶</span><span>Raciones de 12–19 €; chuletón de carne roja para 2, 42 € (carta antigua: <em>confirmar</em>)</span></div>
+    <div class="row"><span class="ic">📞</span><span>915 26 23 69 · elurogallo.es · acepta reservas</span></div>
+    <div class="sub">⭐ Lo que no te puedes perder</div>
+    <ul>
+      <li><strong>Fabada</strong> y callos de tineo</li>
+      <li><strong>Buñuelos de morcilla</strong> (la ración es enorme: pide poca cantidad)</li>
+      <li>Ensaladilla rusa, croquetas caseras y jamón</li>
+      <li>Plato especial Urogallo (patatas fritas, jamón ibérico, huevos fritos y pimientos de Guernica)</li>
+      <li>Solomillo de vaca y chuletón a la parrilla; de postre, filloas o leche frita</li>
+    </ul>
+    <div class="sub">También conviene saber</div>
+    <ul>
+      <li>Opciones vegetarianas y sin gluten, menú infantil y acceso para sillas de ruedas</li>
+      <li>El grupo tiene otros locales (Florida, Majadahonda, Pozuelo y La Taberna en el mismo lago)</li>
+    </ul>
+    <div class="note">⚠️ <strong>Ojo:</strong> las reseñas son desiguales (Google 4,1 y Tripadvisor 3,5). Hay quejas de servicio lento o poco atento y de reservas: según una reseña, a las 13:00 no admiten reserva y atienden por orden de llegada. Llama antes para asegurar mesa en la terraza o junto a la cristalera.</div>
+  </div>
+
+  <div class="card alt">
+    <div class="badge">🔁 Alternativas junto al mismo lago</div>
+    <ul>
+      <li><strong>El Ancla del Lago</strong> (P.º de María Teresa, 2 · tel. 913 54 36 07): arroz con bogavante, croquetas, bravas, callos y parrilla de carbón (chuletón, buey, lenguado). Salón acristalado. Precio medio 25–30 €. Su web da martes a domingo 9:00–00:00: <em>confirmar</em></li>
+      <li><strong>Café del Lago</strong> (P.º del Embarcadero, 16 · metro Lago, L10 · tel. 615 89 28 64): terraza de 600 m² y salón con vistas al lago y al Palacio Real. Cocina mediterránea: croquetas, pulpo a la parrilla, huevos estrellados y arroz marinero. Precio medio unos 25 €. Menú del día de 12,90 € en una guía de 2021. Sin reservas por email.</li>
+      <li><strong>La Taberna de Triciclo</strong> (P.º de María Teresa, 5): aperitivo castizo con gildas, croquetas, ensaladilla rusa y bravas, y brasas (chuletón, morcilla, tuétano). Menú degustación de cinco pases a 52 € (dato de 2024). Cerrado los martes, según esa guía. <em>Confirmar horario actual</em></li>
+      <li><strong>Villa Verbena</strong> (P.º de María Teresa, 3): terraza grande con cenador techado y climatizado, ensaladilla rusa, croquetas, ostras y chuleta de vaca. Cerrado los martes y precio medio unos 35 € (guía de 2021). No tengo claro si sigue operando con ese nombre o ahora es la Taberna de Triciclo: <em>confirmar</em></li>
+      <li><strong>Contramar</strong> (P.º Puerta del Ángel, 12): taberna marinera con frituras (rabas, boquerones) y paella negra con choco. Guía de 2021: <em>confirmar</em></li>
+    </ul>
+    <div class="note">⚠️ <strong>Ojo:</strong> la Casa de Campo es muy grande y los restaurantes están en el lado sur del lago. Es plan de día: en diciembre oscurece pronto, así que mejor comida o aperitivo temprano. Muchos datos vienen de guías de verano: confirmar horarios de invierno.</div>
+  </div>
+</section>
+
+<section id="visitas" hidden>
+  <h2>Visitas y museos</h2>
+
+  <div class="card">
+    <h3>Mirador del Palacio de Cibeles <small>(Mirador Madrid · CentroCentro)</small></h3>
+    <span class="tag">Mirador · Vistas de 360° desde la planta 8, a 70 m</span>
+    <div class="row"><span class="ic">📍</span><span>Plaza de Cibeles, 1 · 28014 Madrid. Se accede por la entrada de CentroCentro</span></div>
+    <div class="row"><span class="ic">🗺️</span><span><a href="https://maps.app.goo.gl/HB2xUvvubNL5PNrT9">Ver en Google Maps</a></span></div>
+    <div class="row"><span class="ic">🚇</span><span><strong>Banco de España</strong> (L2), junto a la plaza. También Cercanías Recoletos y muchos autobuses</span></div>
+    <div class="row"><span class="ic">🕒</span><span>Martes a domingo, 10:30–14:00 y 16:00–19:30, con pases cada 30 min. <strong>Cerrado los lunes</strong> y el 1, 5 y 6 de enero, 1 de mayo, 12 de octubre y 24, 25 y 31 de diciembre. Taquilla (planta 2): 10:00–13:40 y 15:00–19:10</span></div>
+    <div class="row"><span class="ic">💶</span><span><strong>4 €</strong> la entrada general en las fuentes de 2026 (algunas aún dicen 3 €) · reducida 2 € · online suma 0,50 €. Entrar en CentroCentro y ver sus exposiciones es gratis</span></div>
+    <div class="row"><span class="ic">📞</span><span>Entradas en la taquilla de CentroCentro o en la web de CentroCentro. En taquilla solo se vende para el mismo día</span></div>
+
+    <div class="sub">⭐ Lo que no te puedes perder</div>
+    <ul>
+      <li><strong>La vista a lo largo de la calle de Alcalá y la Gran Vía</strong>, con el edificio Metrópolis</li>
+      <li>El Retiro, el Paseo de la Castellana y el Paseo del Prado desde arriba</li>
+      <li><strong>La última hora de luz</strong> (sobre las 18:00 en invierno) para fotos, o el primer pase de las 10:30 para ir con poca gente</li>
+    </ul>
+
+    <div class="sub">También conviene saber</div>
+    <ul>
+      <li>Hay visitas guiadas gratuitas de 30 min (grupos de 9 personas): martes a viernes a las 12:00 y miércoles y viernes a las 17:30. Es un dato de 2025, <em>confirmar</em>.</li>
+      <li>Con media hora basta; con las exposiciones de CentroCentro, hora y media.</li>
+      <li>En la planta 6 hay una terraza bar-restaurante.</li>
+    </ul>
+
+    <div class="note">⚠️ <strong>Ojo:</strong> una guía de accesibilidad dice que el mirador estaba <strong>cerrado por mantenimiento</strong> a principios de 2026. <strong>Confirmar que está abierto</strong> antes de ir. Desde la planta 6 se suben unos 88 escalones, así que no es apto para silla de ruedas. En fines de semana y festivos las plazas de cada pase son limitadas. Elige un día despejado.</div>
+  </div>
+
+  <div class="card">
+    <h3>Jardín El Capricho y Palacio del Capricho <small>(Alameda de Osuna)</small></h3>
+    <span class="tag">Jardín histórico del siglo XVIII · Palacio de los Duques de Osuna, abierto por primera vez desde el 4 de diciembre de 2026</span>
+    <div class="row"><span class="ic">📍</span><span>Paseo de la Alameda de Osuna, 25 · 28042 Madrid (Barajas, en el extremo este de la ciudad)</span></div>
+    <div class="row"><span class="ic">🗺️</span><span><a href="https://maps.app.goo.gl/Gum6LC8UoSnP3WTY6">Ver en Google Maps</a></span></div>
+    <div class="row"><span class="ic">🚇</span><span><strong>El Capricho</strong> (L5). También autobuses 101, 105 y 151 y BiciMAD</span></div>
+    <div class="row"><span class="ic">🕒</span><span><strong>Palacio</strong>: martes a domingo, 10:00–20:00. <strong>Jardín</strong>: 9:00–18:30. Martes a viernes, hay que <strong>reservar</strong>: entran 50 personas cada hora entre las 10:00 y las 16:00 por la puerta del jardín. Desde las 17:00 (según otras fuentes, 18:00) se entra solo al palacio por la puerta de carros de la calle de la Rambla. <strong>Sábados y domingos: acceso libre, sin reserva y hasta completar aforo</strong></span></div>
+    <div class="row"><span class="ic">💶</span><span>El jardín es gratuito. Del palacio no he encontrado precio: <em>confirmar</em></span></div>
+    <div class="row"><span class="ic">📞</span><span>Reserva (martes a viernes) en madrid.es/palaciodelcapricho</span></div>
+
+    <div class="sub">⭐ Lo que no te puedes perder</div>
+    <ul>
+      <li><strong>El palacio por dentro</strong>: las estancias de los duques de Osuna y una exposición permanente con más de 300 piezas (pinturas, mobiliario, documentos)</li>
+      <li><strong>Dos Goya</strong>: <em>La caída</em> y <em>El columpio</em>, encargados por la duquesa para el palacio, expuestos durante los primeros cuatro meses desde la apertura</li>
+      <li><strong>La cámara oscura</strong> en uno de los torreones, con vistas del jardín</li>
+      <li>El jardín: estanque con embarcadero, laberinto de laurel y Plaza de los Emperadores</li>
+    </ul>
+
+    <div class="sub">También conviene saber</div>
+    <ul>
+      <li>La primera exposición temporal está dedicada a las tres duquesas de Osuna del siglo XIX.</li>
+      <li>El jardín tiene unas 17 hectáreas: dedícale hora y media o dos horas, más lo que lleve el palacio.</li>
+      <li>El búnker de la Guerra Civil (Posición Jaca) solo se ve en visitas guiadas gratuitas de Pasea Madrid, con reserva.</li>
+    </ul>
+
+    <div class="note">⚠️ <strong>Ojo:</strong> está lejos del centro. En fin de semana puede haber cola por el aforo, y entre semana es obligatorio reservar. Dentro del jardín no se puede comer, ni entrar con animales ni con bicicletas. Las guías anteriores a diciembre decían que el jardín solo abría fines de semana: ahora, martes a viernes, el jardín solo se visita con reserva y hasta las 16:00 aprox. Cerrado el 25 de diciembre y el 1 de enero el jardín: <em>confirmar</em> si el palacio también.</div>
+  </div>
+
+  <h2 style="margin-top:28px">Excursión a El Escorial</h2>
+
+  <div class="card">
+    <h3>Excursión a San Lorenzo de El Escorial</h3>
+    <span class="tag">Monasterio + cocido en El Charolés</span>
+    <div class="sub">📅 Qué día ir</div>
+    <ul>
+      <li><strong>Viernes o miércoles</strong>: el cocido de El Charolés solo se sirve <strong>lunes, miércoles y viernes</strong>, y el monasterio cierra los <strong>lunes</strong>. Sirven el miércoles y el viernes.</li>
+      <li>El monasterio cierra por completo el <strong>24, 25 y 31 de diciembre</strong>, y también el 1 y 6 de enero.</li>
+    </ul>
+    <div class="sub">🧭 Plan sugerido (invierno, sin coche)</div>
+    <ul>
+      <li><strong>8:30–9:00</strong> Bus 661 o 664 desde Moncloa (llegada hacia las 9:30–10:00)</li>
+      <li><strong>10:00–12:30</strong> Monasterio (unas 2–2,5 h)</li>
+      <li><strong>13:00</strong> Cocido en El Charolés (reservado). Es una comida larga y muy abundante</li>
+      <li><strong>15:30 en adelante</strong> Paseo por el pueblo y el Jardín de los Frailes, y bus 661/664 de vuelta a Moncloa</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>1. Real Monasterio de San Lorenzo de El Escorial</h3>
+    <span class="tag">Patrimonio Mundial UNESCO · Monasterio, basílica, panteón y biblioteca de Felipe II</span>
+    <div class="row"><span class="ic">📍</span><span>Centro de Recepción de Visitantes: Avenida Juan de Borbón y Battenberg, 4 · 28200 San Lorenzo de El Escorial</span></div>
+    <div class="row"><span class="ic">🗺️</span><span><a href="https://www.google.com/maps/search/?api=1&amp;query=Real+Monasterio+de+San+Lorenzo+de+El+Escorial">Ver en Google Maps</a></span></div>
+    <div class="row"><span class="ic">🚇</span><span>No hay metro. Ver <strong>Cómo llegar</strong> más abajo</span></div>
+    <div class="row"><span class="ic">🕒</span><span>Octubre–marzo: martes a domingo, 10:00–18:00 (<strong>último acceso 16:45</strong>). Abril–septiembre hasta las 19:00. <strong>Cerrado los lunes</strong></span></div>
+    <div class="row"><span class="ic">💶</span><span>General 14 € · reducida 7 € (5–16 años, mayores de 65 y estudiantes hasta 25) · menores de 5 gratis · guía +8 € · audioguía 5 €. Online suma 0,77 € de gestión</span></div>
+    <div class="row"><span class="ic">📞</span><span>+34 914 54 87 00 · entradas en tickets.patrimonionacional.es</span></div>
+
+    <div class="sub">⭐ Lo que no te puedes perder</div>
+    <ul>
+      <li><strong>Biblioteca Real</strong> (techos pintados al fresco)</li>
+      <li><strong>Panteón de Reyes</strong> (26 sepulcros) y Panteón de Infantes</li>
+      <li><strong>Basílica</strong> y Patio de los Reyes</li>
+      <li>Palacios de los Austrias y de los Borbones, Salas Capitulares y Sala de las Batallas</li>
+    </ul>
+
+    <div class="sub">También conviene saber</div>
+    <ul>
+      <li>La visita libre lleva unas 2 horas; hay quien dedica 3.</li>
+      <li>Jardín de los Frailes junto a la fachada sur (gratis), y un paseo por el pueblo.</li>
+    </ul>
+
+    <div class="note">⚠️ <strong>Ojo:</strong> hay que tener la entrada <strong>antes de acceder</strong>. Desde febrero de 2026, por obras, los visitantes individuales entran por la <strong>fachada oeste (Patio de los Reyes)</strong>. Miércoles y domingos de 15:00 a 18:00 la entrada es gratis para ciudadanos de la UE, residentes e iberoamericanos, solo en taquilla y con cola. La accesibilidad para movilidad reducida es muy parcial.</div>
+  </div>
+
+  <div class="card">
+    <h3>2. Restaurante El Charolés</h3>
+    <span class="tag">Cocido madrileño · Cocina tradicional · Desde 1977</span>
+    <div class="row"><span class="ic">📍</span><span>Calle Floridablanca, 24 · 28200 San Lorenzo de El Escorial (en el centro del pueblo, cerca del monasterio)</span></div>
+    <div class="row"><span class="ic">🗺️</span><span><a href="https://www.google.com/maps/search/?api=1&amp;query=Charol%C3%A9s+Restaurante+Calle+Floridablanca+24+San+Lorenzo+de+El+Escorial">Ver en Google Maps</a></span></div>
+    <div class="row"><span class="ic">🚇</span><span>No hay metro. Desde la estación de autobuses se llega andando por el pueblo. Con coche: A-6, salida de San Lorenzo</span></div>
+    <div class="row"><span class="ic">🕒</span><span>Todos los días, de 13:00 a 23:30 aprox. (cocina continua). <strong>Cocido solo lunes, miércoles y viernes</strong>, y hay que pedirlo al reservar</span></div>
+    <div class="row"><span class="ic">💶</span><span>Cocido: las fuentes dan entre 44 y 60 € por persona. Con bebida y postre, 50–70 € es lo habitual. A la carta, 40–60 €</span></div>
+    <div class="row"><span class="ic">📞</span><span>+34 918 90 59 75 · charoles@charoles.es · <a href="https://www.charolesrestaurante.com/direccion">charolesrestaurante.com</a></span></div>
+
+    <div class="sub">⭐ Lo que no te puedes perder</div>
+    <ul>
+      <li><strong>El cocido madrileño en tres vuelcos</strong>: sopa de cocido, garbanzos con verduras y las carnes. Primer puesto del ranking de la asociación del cocido (9,9 sobre 10)</li>
+      <li>El caldo de cocido de aperitivo y, según reseñas, un <strong>sorbete de pera</strong> para quien pide cocido</li>
+      <li><strong>Torrija de Santa Teresa</strong></li>
+    </ul>
+
+    <div class="sub">También piden mucho</div>
+    <ul>
+      <li>Verdinas con almejas, merluza de pincho y rabo de toro</li>
+      <li>Croquetas de cigala y gambas, crema de cabrales con pan tostado</li>
+      <li>Callos de la abuela, alcachofas, bacalao y pato (según temporada)</li>
+    </ul>
+
+    <div class="note">⚠️ <strong>Ojo:</strong> es de los cocidos más caros. Las raciones son enormes, así que hay que ir con hambre y sin pedir mucho antes. Varias reseñas critican el pan a 2,60 € y el agua a 4,20 €. Si llegas sin haber pedido cocido y es otro día, no lo servirán. Algunas fuentes dicen que el caldo no se sirve el fin de semana. Reservar sí o sí, y avisar de que quieres cocido.</div>
+  </div>
+
+  <div class="card alt">
+    <div class="badge">🔁 Alternativa 1 a El Charolés (si no hay mesa o no es día de cocido)</div>
+    <h3>2b. Mesón La Cueva</h3>
+    <span class="tag">Cocina castellana · Antigua posada del siglo XVIII · También hacen cocido</span>
+    <div class="row"><span class="ic">📍</span><span>Calle San Antón, 4 · 28200 San Lorenzo de El Escorial (casco histórico, cerca del monasterio)</span></div>
+    <div class="row"><span class="ic">🗺️</span><span><a href="https://www.google.com/maps/search/?api=1&amp;query=Mes%C3%B3n+La+Cueva+Calle+San+Ant%C3%B3n+4+San+Lorenzo+de+El+Escorial">Ver en Google Maps</a></span></div>
+    <div class="row"><span class="ic">🚇</span><span>No hay metro. A pie desde el monasterio o la estación de autobuses</span></div>
+    <div class="row"><span class="ic">🕒</span><span>Martes a domingo, comidas de 13:00 a 16:00 (viernes, sábado y domingo hasta 16:30). Cenas solo viernes y sábado de 21:00 a 23:00. <strong>Cerrado los lunes</strong></span></div>
+    <div class="row"><span class="ic">💶</span><span>Muy variable según la fuente: de 25 € (TheFork) a unos 50 € por persona. El «menú castellano» con sopa, chuletón, bebida y postre ronda los 40 €</span></div>
+    <div class="row"><span class="ic">📞</span><span>+34 918 25 54 03 · reservar, sobre todo el fin de semana</span></div>
+
+    <div class="sub">⭐ Lo que no te puedes perder</div>
+    <ul>
+      <li><strong>Cocido</strong>: <em>confirmar qué días lo sirven</em></li>
+      <li><strong>Sopa castellana</strong> y <strong>huevos Cueva</strong></li>
+      <li><strong>Cochinillo</strong>, <strong>cordero asado</strong> y <strong>chuletón</strong> a la brasa</li>
+    </ul>
+
+    <div class="sub">También piden mucho</div>
+    <ul>
+      <li>Croquetas, huevos rotos y chipirones encebollados</li>
+      <li>Merluza en salsa o a la bilbaína y otros pescados</li>
+      <li>Postres caseros (tarta de hojaldre y crema, leche frita)</li>
+    </ul>
+
+    <div class="note">⚠️ <strong>Ojo:</strong> las opiniones son mixtas: TheFork 8,7–8,8, Tripadvisor 3,6. Se alaba el edificio y el servicio, pero algunos platos y los precios no convencen. No tiene acceso para movilidad reducida y en verano puede hacer calor dentro.</div>
+  </div>
+
+  <div class="card alt">
+    <div class="badge">🔁 Alternativa 2 a El Charolés (si prefieres carne y vistas)</div>
+    <h3>2c. Asador del Rey</h3>
+    <span class="tag">Asador castellano · Cochinillo, cordero y chuletón · Terraza con vistas al monasterio</span>
+    <div class="row"><span class="ic">📍</span><span>Calle Floridablanca, 10 · 28200 San Lorenzo de El Escorial (en pleno centro, a unos 300 m del monasterio)</span></div>
+    <div class="row"><span class="ic">🗺️</span><span><a href="https://www.google.com/maps/search/?api=1&amp;query=Asador+del+Rey+Calle+Floridablanca+10+San+Lorenzo+de+El+Escorial">Ver en Google Maps</a></span></div>
+    <div class="row"><span class="ic">🚇</span><span>No hay metro. A pie desde el monasterio o la estación de autobuses</span></div>
+    <div class="row"><span class="ic">🕒</span><span><em>Confirmar al reservar</em>: no he encontrado un horario fiable</span></div>
+    <div class="row"><span class="ic">💶</span><span>Gama media-alta (€€–€€€). Tiene menú cerrado con entrantes para compartir, segundo, postre, pan y bebida. <em>Confirmar precio</em></span></div>
+    <div class="row"><span class="ic">📞</span><span>+34 699 84 00 15 · <a href="https://www.opentable.es/r/asador-del-rey-san-lorenzo-de-el-escorial">reservar en OpenTable</a></span></div>
+
+    <div class="sub">⭐ Lo que no te puedes perder</div>
+    <ul>
+      <li><strong>Cochinillo asado</strong></li>
+      <li><strong>Cordero asado</strong> (horno clásico)</li>
+      <li><strong>Chuletón</strong> y entrecot de vaca</li>
+    </ul>
+
+    <div class="sub">También conviene saber</div>
+    <ul>
+      <li>La terraza con vistas al monasterio es muy demandada: pedirla al reservar (en invierno, mejor comer dentro)</li>
+    </ul>
+
+    <div class="note">⚠️ <strong>Ojo:</strong> es el mejor valorado de los cercanos al monasterio (Tripadvisor 4,6 con más de 2.400 opiniones) y está en plena zona turística, así que se llena. No es el sitio para el cocido.</div>
+  </div>
+
+  <div class="card">
+    <h3>🚌 Cómo llegar</h3>
+    <span class="tag">Desde Madrid · Con y sin coche</span>
+
+    <div class="sub">A San Lorenzo de El Escorial (monasterio y restaurante)</div>
+    <ul>
+      <li><strong>Autobús 661 o 664</strong> desde el intercambiador de <strong>Moncloa</strong> (metro L3 y L6). Unos 55 min, <strong>3 € por trayecto</strong> (guías antiguas dicen 4,20 €; la tarifa actual del Consorcio es 3 €). Se paga a bordo. La 661 va por Galapagar y es más frecuente, la 664 va por Guadarrama. Llegan a la <strong>estación de autobuses, calle Juan de Toledo, 5</strong>, a unos 800 m del monasterio, y es la opción más cómoda</li>
+      <li><strong>Tren Cercanías C-8a</strong> (algunas guías la llaman C-3) desde Atocha, Sol, Nuevos Ministerios o Chamartín: unos 53 min desde Chamartín y 1 h 8 min desde Atocha, <strong>4,05 €</strong>, aproximadamente un tren por hora. Hay que buscar el destino «El Escorial», porque otros trenes de la línea van a Cercedilla. La estación está en la parte baja, a unos 2 km del monasterio y en cuesta: bus urbano L1 (1,50 €) o taxi</li>
+      <li><strong>En coche</strong>: A-6 y luego M-600 o M-505, unos 45–55 min. Zona azul junto al monasterio y parking público en el centro</li>
+      <li><strong>Excursión organizada</strong> desde Madrid: unos 37–59 € según operador, 5 h. Ahorra la logística, pero no deja comer tranquilo en El Charolés</li>
+    </ul>
+
+    <div class="note">⚠️ Los horarios de autobús y los precios cambian y varían entre fuentes, así que conviene confirmarlos en el Consorcio de Transportes de Madrid (crtm.es) y en Patrimonio Nacional unos días antes del viaje.</div>
+  </div>
+</section>
+
+<section id="ocio" hidden>
+  <h2>Copas y ocio</h2>
+  <div class="card">
+    <h3>Mágicas Navidades + Ice Festival <small>(Torrejón de Ardoz)</small></h3>
+    <span class="tag">Parque navideño · esculturas de hielo · pista de patinaje · del 14 nov 2026 al 10 ene 2027</span>
+    <div class="row"><span class="ic">📍</span><span>Recinto Ferial de Torrejón de Ardoz (C. Telémaco, 11) · fuera de Madrid ciudad</span></div>
+    <div class="row"><span class="ic">🗺️</span><span><a href="https://www.google.com/maps/search/?api=1&amp;query=M%C3%A1gicas+Navidades+Recinto+Ferial+Torrej%C3%B3n+de+Ardoz">Ver en Google Maps</a> (enlace de búsqueda)</span></div>
+    <div class="row"><span class="ic">🚇</span><span>Cercanías Renfe <strong>Torrejón de Ardoz</strong> (C2 y C7), a unos 100 m del recinto. También autobuses urbanos e interurbanos</span></div>
+    <div class="row"><span class="ic">🕒</span><span>Abre a las 16:00 y cierra a las 23:00 (00:00 viernes y sábados). Pases del Ice Festival cada 15 min desde las 16:15; pista de hielo en turnos de 30 min desde las 16:30. <strong>Cerrado 24 y 31 dic, 5 y 7 ene</strong> (confirmar en la web oficial)</span></div>
+    <div class="row"><span class="ic">💶</span><span>Entrada general de 5 a 10 € según el día. Ice Festival aparte: 16–17 € adultos, 14–15 € de 2 a 12 años. Pista de hielo 7–9 €. Menores de 2 años gratis. Atrápalo vende parque + Ice a 16 € en días de diciembre: <em>comparar antes de comprar</em></span></div>
+    <div class="row"><span class="ic">🎟️</span><span>parquemagicasnavidades.es · comprar online, el aforo es limitado</span></div>
+
+    <div class="sub">⭐ Lo que no te puedes perder</div>
+    <ul>
+      <li><strong>Ice Festival «Titanes del Mar»</strong>: esculturas de hielo de 22 artistas de 14 países, con una ballena jorobada de unos 15 metros, Kraken, Neptuno, tiburón blanco y peces abisales</li>
+      <li><strong>Pista de hielo sobre un lago</strong> (más de 1.000 m²)</li>
+      <li><strong>El Viaje de Noel</strong>: cúpula inmersiva 360º</li>
+      <li><strong>El Vuelo de Santa</strong>: Papá Noel cruza el cielo cada noche</li>
+    </ul>
+
+    <div class="sub">También conviene saber</div>
+    <ul>
+      <li>Linternas de Asia: más de 1 km de figuras luminosas</li>
+      <li>Camino de Belén a tamaño real, noria de 42 m y el musical «El Elfo travieso»</li>
+      <li>Hay 6 zonas de comida y puedes salir y volver a entrar con sello en la mano</li>
+    </ul>
+
+    <div class="note">⚠️ <strong>Ojo:</strong> dentro del Ice Festival la temperatura es de -9 ºC, así que lleva abrigo, guantes, gorro y calcetines gruesos. Los precios salen de guías de terceros y varían según el día: confirmar en la web oficial.</div>
+  </div>
+
+  <div class="card">
+    <h3>Rosewood Villa Magna: luces, pista de hielo y El Chalet <small>(Paseo de la Castellana)</small></h3>
+    <span class="tag">Hotel 5 estrellas · pista de patinaje en los jardines · chalet alpino de cocina suiza</span>
+    <div class="row"><span class="ic">📍</span><span>Paseo de la Castellana, 22 · 28046 Madrid</span></div>
+    <div class="row"><span class="ic">🗺️</span><span><a href="https://www.google.com/maps/search/?api=1&amp;query=Rosewood+Villa+Magna+Paseo+de+la+Castellana+22+Madrid">Ver en Google Maps</a> (enlace de búsqueda)</span></div>
+    <div class="row"><span class="ic">🚇</span><span><strong>Rubén Darío</strong> (L5) y <strong>Gregorio Marañón</strong> (L7 y L10), a pocos minutos andando <em>(distancia aproximada, confirmar)</em></span></div>
+    <div class="row"><span class="ic">🕒</span><span><strong>Pista</strong>: cerrada lunes y martes (salvo 7 y 8 dic). El año pasado: mié–jue 17:00–21:00, vie 17:00–23:00, sáb/dom/festivos 14:00–23:00, último pase una hora antes; 24 y 31 dic 14:00–18:00. <em>Horarios de este año a confirmar</em></span></div>
+    <div class="row"><span class="ic">💶</span><span>Pista: 24 € por persona el año pasado, con chocolate caliente y churros. Turno de una hora, con 30 min de patinaje. Reserva online previa. Guantes obligatorios: si no llevas, 12 € el par. <em>Precio de este año a confirmar</em></span></div>
+    <div class="row"><span class="ic">📞</span><span>915 871 985 (teléfono de reservas que citaba una guía de 2023: <em>confirmar</em>) · rosewoodhotels.com/es-ES/villa-magna</span></div>
+
+    <div class="sub">⭐ Lo que no te puedes perder</div>
+    <ul>
+      <li><strong>La pista de hielo en los jardines</strong>, rodeada de luces y decoración navideña</li>
+      <li><strong>El Chalet</strong>: cabaña de madera con cocina alpina. Fondue, raclette suiza, Wiener Schnitzel de ternera, sopa de cebolla y Apfelstrudel, con menú cerrado o a la carta</li>
+      <li><strong>Las luces y el árbol de Navidad</strong> del hotel, para verlo de noche</li>
+    </ul>
+
+    <div class="sub">También conviene saber</div>
+    <ul>
+      <li><strong>Lounge Alpino</strong>, junto a la pista: chimeneas, música y una carta de antojos invernales</li>
+      <li><strong>Après-Skate Lounge</strong> en la terraza, con reserva previa</li>
+      <li>El acceso a la pista es gratis para huéspedes, clientes de Las Brasas de Castellana y Amós, y quien reserve el Afternoon Tea en Flor y Nata</li>
+      <li>Parte de lo recaudado va a la investigación contra el cáncer infantil</li>
+    </ul>
+
+    <div class="note">⚠️ <strong>Ojo:</strong> no he encontrado ninguna "casa Duiza" en el hotel. He entendido <strong>casa suiza = El Chalet</strong>; si te referías a otra cosa, dímelo. El chalet abrió el 29 de noviembre y estuvo abierto hasta mediados de febrero en ediciones anteriores: confirmar fechas y reservar mesa. Los precios y horarios de la pista son del año pasado, y la web oficial de este año solo confirma que cierra lunes y martes.</div>
+  </div>
+
+  <div class="card">
+    <h3>Formaje <small>(quesería artesana · cata de quesos)</small></h3>
+    <span class="tag">Tienda de quesos artesanos con catas guiadas maridadas con vino</span>
+    <div class="row"><span class="ic">📍</span><span>Plaza de Chamberí, 9, local 3 · 28010 Madrid (bodega de catas bajo la tienda). Tiene otra tienda en C. de Castelló, 28 (Salamanca): <em>confirmar en cuál es la cata que reserves</em></span></div>
+    <div class="row"><span class="ic">🗺️</span><span><a href="https://maps.app.goo.gl/McG84kEdH2HEnzVa9">Ver en Google Maps</a></span></div>
+    <div class="row"><span class="ic">🚇</span><span><strong>Iglesia</strong> (L1) (Time Out); la plaza también queda cerca de Bilbao y Quevedo <em>(a confirmar)</em></span></div>
+    <div class="row"><span class="ic">🕒</span><span>Tienda: lun–sáb 10:00–21:00, domingo cerrado (según Google; fuentes antiguas dan partido de 10:00–15:00 y 17:00–21:00, sábado hasta las 15:00). Las catas se reservan por fecha en formaje.com</span></div>
+    <div class="row"><span class="ic">💶</span><span>Cata: unos 50–55 € por persona (el ticket regalo cuesta 55 €). Dura 2 horas. Hay catas privadas</span></div>
+    <div class="row"><span class="ic">📞</span><span>919 20 90 73 · formaje.com</span></div>
+
+    <div class="sub">⭐ Lo que no te puedes perder</div>
+    <ul>
+      <li><strong>La cata guiada</strong>: siete quesos artesanos maridados con dos vinos (tinto y blanco), con pan y mantequilla</li>
+      <li>Explican productor, ganadería y elaboración de cada queso</li>
+      <li>Quesos que se citan mucho: Stilton, Comté, Cabrales, Pasiego y Manchego</li>
+    </ul>
+
+    <div class="sub">También conviene saber</div>
+    <ul>
+      <li>Se puede comprar queso en la tienda después, con asesoramiento y para probar antes de elegir</li>
+      <li>Hay cestas y quesos para llevar de regalo</li>
+    </ul>
+
+    <div class="note">⚠️ <strong>Ojo:</strong> reserva con antelación en la web y no comas antes. Trabajan con leche cruda, importante si hay embarazadas o niños pequeños. Los precios de la cata son orientativos: confirmar el de tu fecha. Si prefieres más opciones, tienes también <strong>La Carbonera</strong> (cata de vinos y quesos) en tu lista.</div>
+  </div>
+</section>
+
+<section id="compras" hidden>
+  <h2>Compras</h2>
+  <h2 style="font-size:16px;margin:0 0 10px">Mercados navideños</h2>
+
+  <div class="card">
+    <h3>Mercado de Navidad de Nuevos Ministerios <small>(El Corte Inglés de Castellana)</small></h3>
+    <span class="tag">Mercado navideño · comida y espectáculo de luces · 5 nov 2026 – 5 ene 2027</span>
+    <div class="row"><span class="ic">📍</span><span>Aparcamiento exterior de El Corte Inglés de Castellana, junto a Nuevos Ministerios</span></div>
+    <div class="row"><span class="ic">🗺️</span><span><a href="https://www.google.com/maps/search/?api=1&amp;query=Mercado+de+Navidad+Nuevos+Ministerios+El+Corte+Ingl%C3%A9s+Castellana+Madrid">Ver en Google Maps</a> (enlace de búsqueda)</span></div>
+    <div class="row"><span class="ic">🚇</span><span><strong>Nuevos Ministerios</strong> (L6, L8, L10) y Cercanías, con acceso directo</span></div>
+    <div class="row"><span class="ic">🕒</span><span>Casetas 12:00–22:00 todos los días; comida hasta las 23:00. <strong>24 y 31 dic: 12:00–17:00. Cerrado 25 dic y 1 ene</strong></span></div>
+    <div class="row"><span class="ic">💶</span><span>Entrada gratuita, con control de aforo en horas punta</span></div>
+    <div class="sub">⭐ Lo que no te puedes perder</div>
+    <ul>
+      <li>Los food trucks y puestos de comida (cerca de 20) de restaurantes madrileños</li>
+      <li>El espectáculo de luces, con primer pase sobre las 18:00 (según una guía)</li>
+      <li>El árbol de 9 metros y el belén</li>
+    </ul>
+    <div class="note">⚠️ <strong>Ojo:</strong> la zona de comida tiene colas de 20:00 a 22:00 de jueves a domingo. Mejor entre semana, de 12:00 a 14:00. Calcula una o dos horas de visita.</div>
+  </div>
+
+  <div class="card">
+    <h3>La Navideña de Plaza de España</h3>
+    <span class="tag">Mercado navideño · pista de hielo · árbol transitable · 21 nov 2026 – 7 ene 2027</span>
+    <div class="row"><span class="ic">📍</span><span>Plaza de España, junto a los Jardines de Sabatini y la calle Bailén</span></div>
+    <div class="row"><span class="ic">🗺️</span><span><a href="https://www.google.com/maps/search/?api=1&amp;query=La+Navide%C3%B1a+Plaza+de+Espa%C3%B1a+Madrid">Ver en Google Maps</a> (enlace de búsqueda)</span></div>
+    <div class="row"><span class="ic">🚇</span><span><strong>Plaza de España</strong> (L2, L3, L10)</span></div>
+    <div class="row"><span class="ic">🕒</span><span>10:00–22:00 (según varias fuentes; entre semana alguna da 12:00–22:00). Festivos 24, 25, 31 dic y 1 ene: <em>confirmar</em></span></div>
+    <div class="row"><span class="ic">💶</span><span>Entrada gratuita. Pista de hielo, unos 10 € (<em>confirmar</em>)</span></div>
+    <div class="sub">⭐ Lo que no te puedes perder</div>
+    <ul>
+      <li>El árbol de 14 metros que se recorre por dentro</li>
+      <li>La pista de hielo natural de 600 m²</li>
+      <li>La Casa de Papá Noel y las casetas de artesanía (unas 36)</li>
+    </ul>
+    <div class="note">⚠️ <strong>Ojo:</strong> una guía da la fecha final como 11 de enero; el resto, 7 de enero. Es uno de los más concurridos: pico los viernes desde las 18:30, los sábados y los festivos.</div>
+  </div>
+
+  <h2 style="font-size:16px;margin:24px 0 10px">Más mercados</h2>
+
+  <div class="card alt">
+    <div class="badge">🎄 Otros mercados navideños</div>
+    <ul>
+      <li><strong>Plaza Mayor</strong>: 104 casetas de belenes, adornos y artículos de broma. Hasta el 31 dic. Dom–jue 10:00–21:00; vie, sáb y vísperas 10:00–22:00. Metro Sol u Ópera</li>
+      <li><strong>Feria de Artesanía, Paseo de Recoletos</strong> (entre Colón y Cibeles): unas 130 casetas de artesanía, ideal para regalos. Hasta el 30 dic, 11:00–21:00 (24 dic hasta las 15:00, 25 dic cerrado)</li>
+      <li><strong>Plaza de Colón</strong>: pista de patinaje y carrusel. Del 4 dic al 10 ene, entrada gratuita (una sola fuente: <em>confirmar</em>)</li>
+      <li><strong>Navidad en el Río</strong> (Puente del Rey, Madrid Río): mercado con pista de hielo y de trineos. Fechas y horario sin confirmar</li>
+      <li><strong>Mercado de las Ranas</strong> (Plaza de Santa Ana y Barrio de las Letras): sábado 19 dic, 12:00–20:00, gratis. Hoy, 20 dic, ya no está</li>
+      <li><strong>Pop Arq Store</strong> (Colegio de Arquitectos, C. Hortaleza 63): 19 y 20 dic, 11:30–21:00. Hoy es el último día</li>
+      <li><strong>Mercadillo del Gato</strong>: las fuentes no coinciden. Unas dicen Hotel Palace del 4 al 13 dic y otras Gran Vía 13 del 11 dic al 5 ene. <em>Confirmar si sigue abierto</em></li>
+    </ul>
+    <div class="note">⚠️ <strong>Ojo:</strong> los mercados de Plaza Mayor y Recoletos cierran antes de fin de año; Nuevos Ministerios y Plaza de España siguen hasta enero.</div>
+  </div>
+</section>
+
+<section id="info" hidden>
+  <h2>Info útil</h2>
+  <h2 style="font-size:16px;margin:0 0 10px">Coches, motos y trayectos</h2>
+
+  <div class="card">
+    <h3>🚗 Coche por días <small>(alquiler clásico)</small></h3>
+    <span class="tag">Hertz · Avis · Europcar · Sixt · Enterprise · Goldcar</span>
+    <div class="row"><span class="ic">💶</span><span>Hay mucha diferencia entre fuentes. Orientativo: 25–55 € al día en Avis, Hertz y Europcar, y 40–80 € en Sixt. Un ejemplo con fecha: el 26 oct 2026, Avis en Chamartín costaba 64 € por 1 día y 97 € por 3 días con automático; el mismo coche en la T4 del aeropuerto salía a 72 € por 3 días. <em>Los precios cambian a diario: comparar</em></span></div>
+    <div class="row"><span class="ic">📍</span><span>Aeropuerto Barajas (T1–T4, abierto 24 h, suele salir más barato en varios días pero con recargo de aeropuerto de ~13%), estaciones de Atocha y Chamartín, y oficinas de barrio (p. ej. Hertz en C. Princesa 14, Sixt en Castellana 90: <em>confirmar</em>)</span></div>
+    <div class="sub">📍 Oficinas cerca de Diego de León</div>
+    <ul>
+      <li><strong>Sixt Madrid-Serrano</strong>: C. de Serrano 98 (28006), tel. 871 180 192, abierto de 7:00 a 21:00 todos los días. Es la más cercana que he encontrado. <a href="https://www.google.com/maps/search/?api=1&amp;query=Sixt+Calle+de+Serrano+98+Madrid" target="_blank" rel="noopener">Ver en Maps</a></li>
+      <li><strong>Daperton</strong> (alquiler local): C. de Goya 5 y C. de Jorge Juan con Doctor Esquerdo 36, tel. 660 616 660, horarios sin confirmar. <strong>Enterprise</strong>: C. del Doctor Esquerdo 62. <a href="https://www.google.com/maps/search/?api=1&amp;query=Enterprise+Calle+del+Doctor+Esquerdo+62+Madrid" target="_blank" rel="noopener">Ver en Maps</a></li>
+      <li><strong>Hertz y Thrifty</strong> en el Hotel Villa Magna (Paseo de la Castellana 22), tel. 915 769 048. Una comparativa de ejemplo marcaba Hertz desde 33 €/día. <a href="https://www.google.com/maps/search/?api=1&amp;query=Hertz+Hotel+Villamagna+Paseo+de+la+Castellana+22+Madrid" target="_blank" rel="noopener">Ver en Maps</a></li>
+      <li><strong>Edilfar</strong>: C. de Don Ramón de la Cruz 105 y <strong>Free2Move</strong> con base en C. Virgen de la Paz 8 (desde ~41 €/día). Sin horarios. <em>Confirmar</em></li>
+    </ul>
+    <div class="note">⚠️ <strong>Ojo:</strong> las distancias a pie desde la parada de metro de Diego de León no las he medido: son oficinas del barrio de Salamanca. Mirar el mapa antes de ir.</div>
+    <div class="sub">También conviene saber</div>
+    <ul>
+      <li>El día son 24 horas desde la recogida. Compara también la duración siguiente: a veces 3 días salen más baratos que 2.</li>
+      <li>Elige combustible lleno/lleno. Goldcar y otras low-cost anuncian desde 5–9 €/día, pero con franquicia alta y depósito de combustible a su precio.</li>
+      <li>Edad mínima: 21 años (Avis, 23), con recargo de 10–25 €/día a menores de 25. Depósito en tarjeta de crédito desde 200–250 €.</li>
+      <li>Conductor adicional: 6–12 €/día. Devolver en otro punto (one-way): 35–120 €.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>⏱️ Coche por minutos, horas o día <small>(carsharing)</small></h3>
+    <span class="tag">Free2Move · WiBLE · Voltio · guppy · Europcar On Demand</span>
+    <div class="row"><span class="ic">💶</span><span><strong>Free2Move</strong> (Fiat 500e y Peugeot e-208): desde 0,19–0,22 €/min, 8,99 €/hora y 35,48 €/día. Alta de 9 €. También en el aeropuerto (con tasa)</span></div>
+    <div class="row"><span class="ic">💶</span><span><strong>WiBLE</strong> (Kia Niro híbrido enchufable): desde 0,19 €/min, 6,5 €/h a partir de la 2.ª hora y 60 €/día con 100 km incluidos. Sirve para viajes más largos fuera de la ciudad</span></div>
+    <div class="row"><span class="ic">💶</span><span><strong>Voltio</strong> (eléctricos, Mutua): 0,19–0,45 €/min, 54,99 € las 24 h y 94,99 € las 48 h, con 100 km incluidos. Sobrecargo de 7,99 € por empezar o acabar en el aparcamiento P1 del aeropuerto</span></div>
+    <div class="sub">También conviene saber</div>
+    <ul>
+      <li><strong>Zity cerró</strong> el 21 de mayo de 2026. Free2Move está en proceso de venta a Mutares: en principio el servicio continúa.</li>
+      <li>Se reserva en la app, con carné de conducir y tarjeta. Los eléctricos aparcan gratis en zona SER (azul y verde) dentro de la zona de servicio.</li>
+      <li>El coche se puede sacar de la zona, pero hay que volver a ella para terminar el viaje.</li>
+    </ul>
+    <div class="note">⚠️ <strong>Ojo:</strong> los precios vienen de comparativas y webs oficiales de fechas distintas. Compruébalos en la app antes de empezar.</div>
+  </div>
+
+  <div class="card">
+    <h3>🛵 Moto por minutos o por días</h3>
+    <span class="tag">Cooltra · Cabify Motos · Acciona · motos eléctricas</span>
+    <div class="row"><span class="ic">💶</span><span><strong>Cabify Motos</strong>: 0,33 €/min, todo incluido, con dos cascos. 24 h. La pausa cuenta igual</span></div>
+    <div class="row"><span class="ic">💶</span><span><strong>Cooltra</strong>: unos 0,26–0,35 €/min (con bonos baja a ~0,26). Alquiler por horas y por días en su app: el precio depende del modelo, se ve al reservar. Hubo pases ilimitados de 8 h (19 €), 24 h (29 €) y 48 h (49 €) <em>(dato antiguo: confirmar)</em></span></div>
+    <div class="row"><span class="ic">💶</span><span><strong>Acciona</strong> (eléctricas equivalentes a 125 cc, más de 1.000 motos, 24 h, dentro de la M-30): unos 0,33–0,36 €/min en modo Standard (50 km/h), 0,38–0,42 en Custom (80 km/h) y 0,42–0,48 en Xtra (100 km/h). La pausa, hasta 6 horas, cuesta ~0,15–0,17 €/min. <em>Las webs oficiales y las guías no coinciden: confirmar en la app</em></span></div>
+    <div class="row"><span class="ic">⏱️</span><span><strong>Acciona por horas (bonos de minutos prepagados)</strong>: 60 min por 15–16 €, 150 min por 36–38 € y 300 min por 65 €, o 500 min por 95–120 €. Con bono sale a ~0,24–0,26 €/min. No hay alquiler por días: para un día entero compensa más Cooltra (pase de 24 h) o una tienda. Necesita carné A1/A2/A o B con 3 años de antigüedad, y llevar el carné original</span></div>
+    <div class="sub">También conviene saber</div>
+    <ul>
+      <li>Requisitos: 18 años y carné AM o B para motos de 50 cc. Para 125 cc, carné A1/A, o 21 años y 3 años de carné B. Hay que llevar el carné original.</li>
+      <li>Zona de servicio: dentro de la M-30. No suben niños y no son rápidas ni potentes (50 cc, hasta ~48 km/h).</li>
+      <li>Se puede circular por el centro y no se paga zona SER. Mal aparcada, la multa de la empresa llega a 75 €.</li>
+      <li>Muving: no he encontrado datos de que opere en Madrid en 2026.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>🏍️ Moto por días <small>(alquiler con recogida)</small></h3>
+    <span class="tag">Rentalmotorbike · Motos Cortés · Momoven (entre particulares)</span>
+    <div class="row"><span class="ic">💶</span><span><strong>Scooter 125 cc</strong> (Piaggio Liberty, Yamaha NMAX, SYM Symphony): unos 27–35 €/día en Rentalmotorbike según la duración, con 100–150 km/día. Entre particulares (Momoven) hay anuncios desde 20 €/día</span></div>
+    <div class="row"><span class="ic">💶</span><span><strong>Motos Cortés (Yamaha)</strong>: NMAX 45 € laborable, 50 € festivo y 95 € fin de semana (150 km/día, seguro a todo riesgo, fianza de 300 €). XMAX 125: 50 / 55 / 105 €</span></div>
+    <div class="row"><span class="ic">💶</span><span><strong>Más cilindrada</strong>: scooter 300 cc desde ~43 €/día; trail o gran turismo de 120–150 €/día (BMW, Ducati)</span></div>
+    <div class="row"><span class="ic">📍</span><span>Rentalmotorbike tiene punto en la estación de Atocha (algunas fichas incluyen casco, antirrobo y consigna de equipaje)</span></div>
+    <div class="sub">📍 Tiendas cerca de Diego de León</div>
+    <ul>
+      <li><strong>Cooltra Salamanca</strong>: C. del Vizconde de Matamala 15 (28028), tel. 931 228 652 / 912 994 949. Horario publicado: lunes a viernes 9:00–18:00 (<em>confirmar, los fines de semana figura cerrada</em>). Valoración de Google 2,5/5 por la atención al cliente. <a href="https://www.google.com/maps/search/?api=1&amp;query=Cooltra+Calle+Vizconde+de+Matamala+15+Madrid" target="_blank" rel="noopener">Ver en Maps</a></li>
+      <li><strong>Beebiker</strong>: C. Fundadores 3 (28028), tel. 918 008 291. <strong>Motos &amp; Bikes</strong>: C. Príncipe de Vergara 24 (28001). Sin horarios. <em>Confirmar</em></li>
+      <li><strong>Cooltra Conde Duque</strong> (centro): C. Conde Duque 22, abierto todos los días 10:00–14:00 y 16:00–20:00, tel. 912 994 494. Alquila por 1, 2 o 3 días y hasta un mes, o con tour. <a href="https://www.google.com/maps/search/?api=1&amp;query=Cooltra+Calle+Conde+Duque+22+Madrid" target="_blank" rel="noopener">Ver en Maps</a></li>
+      <li>Rentalmotorbike lista un NMAX 125 con recogida en <strong>Prosperidad</strong> (125 km/día), zona cercana a Diego de León.</li>
+    </ul>
+    <div class="sub">También conviene saber</div>
+    <ul>
+      <li><strong>Por horas</strong>: no he encontrado ninguna tienda con tarifa horaria; el alquiler se cobra por días. Para ratos cortos, mejor Cabify Motos, Cooltra o Acciona (por minutos, más arriba).</li>
+      <li>Para 125 cc hace falta carné A1/A, o B con 3 años de antigüedad. Algunas fichas piden edad mínima de 23–25 años y fianza de 400 €. El 50 cc o eléctrico solo pide carné B.</li>
+      <li>Revisa la franquicia (389–1.959 € según modelo), si el casco va incluido y los km diarios. El segundo casco para acompañante no siempre está incluido.</li>
+      <li>En diciembre hace frío en moto: llevar guantes y abrigo. Algunas tiendas dan manta y guantes.</li>
+    </ul>
+    <div class="note">⚠️ <strong>Ojo:</strong> los precios son de listados de diciembre; la fecha exacta, la duración y el modelo los cambian. Confirmar antes de reservar.</div>
+  </div>
+
+  <div class="card">
+    <h3>🚕 Por trayectos <small>(taxi y VTC)</small></h3>
+    <span class="tag">Taxi · Free Now · Uber · Cabify · Bolt</span>
+    <div class="row"><span class="ic">✈️</span><span><strong>Taxi al aeropuerto: 33 € fijos</strong> desde y hasta cualquier punto dentro de la M-30, a cualquier hora y terminal, sin suplementos. Fuera de la M-30 va por taxímetro (mínimo de ~20–22 €)</span></div>
+    <div class="row"><span class="ic">🚕</span><span><strong>Taxi urbano</strong>: bajada de bandera de unos 2,5–3,2 € más 1,40 €/km de día y 1,60 €/km de noche, fines de semana y festivos. Un trayecto de 5–6 km cuesta unos 9–13 €. Se pide con Free Now o Pidetaxi al mismo precio del taxímetro</span></div>
+    <div class="row"><span class="ic">📱</span><span><strong>Uber y Cabify Lite</strong>: unos 8–14 € para 5 km y 14–22 € para 10 km. <strong>Bolt</strong> suele ser un 10–15% más barato. Al aeropuerto, entre 22 y 50 € según la demanda</span></div>
+    <div class="sub">También conviene saber</div>
+    <ul>
+      <li>Para el aeropuerto suele compensar el taxi por el precio cerrado. Uber y Cabify recogen en una zona VTC aparte, a 5–10 minutos andando, y pueden cargar 3 € si pides desde dentro del recinto.</li>
+      <li>En horas punta (8–10 y 18–21), noches de fin de semana y lluvia, los VTC suben de precio.</li>
+      <li>Alternativa para grupos grandes: traslado privado con precio cerrado.</li>
+    </ul>
+  </div>
+
+  <div class="card alt">
+    <div class="badge">🌿 Zona de bajas emisiones y aparcamiento</div>
+    <ul>
+      <li>Los coches de alquiler y de carsharing ya llevan distintivo ambiental. Una guía cita 5 € por el distintivo ZBE; entrar sin autorización puede costar 200 € de multa. <em>Confirmar con la empresa</em></li>
+      <li>Aparcar en el centro es caro y escaso: parkings privados de 15–20 € al día.</li>
+      <li>Para esta semana, varios planes (El Escorial, Torrejón, el centro) tienen buena conexión en Cercanías, bus o metro. El coche solo compensaría para El Capricho o la Casa de Campo si vas en grupo.</li>
+    </ul>
+  </div>
+
+  <div class="empty">Aquí irán también transporte público (abono turístico, aeropuerto), teléfonos y más consejos prácticos.</div>
+</section>
+
+</main>
+
+<script>
+  var tabs = document.querySelectorAll('nav button');
+  tabs.forEach(function(b){
+    b.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.setAttribute('aria-selected', t === b ? 'true' : 'false'); });
+      document.querySelectorAll('main section').forEach(function(s){ s.hidden = (s.id !== b.dataset.tab); });
+      window.scrollTo({top:0});
+    });
+  });
+</script>
+</body>
+</html>
