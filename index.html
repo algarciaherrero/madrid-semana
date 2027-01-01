@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Semana en Madrid · Plan</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
   :root{--red:#b3262e;--bg:#f4f1ec;--card:#fff;--line:#e3ddd3;--txt:#2b2b2b;--mut:#6b6b6b;}
   *{box-sizing:border-box}
@@ -36,6 +37,7 @@
   @media(max-width:560px){.two{grid-template-columns:1fr}}
   .note{margin-top:14px;padding:10px 12px;background:#fff7e0;border:1px solid #f0dca0;border-radius:6px;font-size:13px}
   .empty{color:var(--mut);font-size:14px;border:1px dashed var(--line);border-radius:8px;padding:18px;text-align:center}
+  .pin{background:#b3262e;color:#fff;border:2px solid #fff;border-radius:50%;width:26px;height:26px;line-height:22px;text-align:center;font-weight:bold;font-size:12px;box-shadow:0 1px 4px rgba(0,0,0,.4)}
 </style>
 </head>
 <body>
@@ -553,30 +555,9 @@
   </div>
 
   <div class="card">
-    <h3>Mapa esquemático</h3>
-    <svg viewBox="0 0 400 470" role="img" aria-label="Esquema de la ruta por el Retiro" style="width:100%;height:auto;display:block;background:#eef4e6;border:1px solid var(--line);border-radius:8px">
-      <path d="M30 30 L370 30 L380 440 L180 445 L40 430 Z" fill="#dfead0" stroke="#a9bf8f" stroke-width="2"/>
-      <ellipse cx="170" cy="170" rx="55" ry="32" fill="#bfd9ec" stroke="#8fb5d1"/>
-      <text x="170" y="174" font-size="10" text-anchor="middle" fill="#456">Estanque</text>
-      <text x="20" y="20" font-size="10" fill="#666">N ↑ (aprox.)</text>
-      <text x="200" y="462" font-size="10" text-anchor="middle" fill="#666">Sur (Atocha)</text>
-      <polyline points="60,60 110,100 140,125 170,170 165,235 200,255 175,290 190,385 285,335 320,300 340,90 360,125" fill="none" stroke="#b3262e" stroke-width="2.5" stroke-dasharray="6 4"/>
-      <g font-size="13" font-weight="bold" text-anchor="middle" fill="#fff">
-        <a href="#p1"><circle cx="60" cy="60" r="12" fill="#b3262e"/><text x="60" y="65">1</text></a>
-        <a href="#p2"><circle cx="110" cy="100" r="12" fill="#b3262e"/><text x="110" y="105">2</text></a>
-        <a href="#p3"><circle cx="140" cy="125" r="12" fill="#b3262e"/><text x="140" y="130">3</text></a>
-        <a href="#p4"><circle cx="170" cy="170" r="12" fill="#b3262e"/><text x="170" y="175">4</text></a>
-        <a href="#p5"><circle cx="165" cy="235" r="12" fill="#b3262e"/><text x="165" y="240">5</text></a>
-        <a href="#p6"><circle cx="200" cy="255" r="12" fill="#b3262e"/><text x="200" y="260">6</text></a>
-        <a href="#p7"><circle cx="175" cy="290" r="12" fill="#b3262e"/><text x="175" y="295">7</text></a>
-        <a href="#p8"><circle cx="190" cy="385" r="12" fill="#b3262e"/><text x="190" y="390">8</text></a>
-        <a href="#p9"><circle cx="285" cy="335" r="12" fill="#b3262e"/><text x="285" y="340">9</text></a>
-        <a href="#p10"><circle cx="320" cy="300" r="12" fill="#b3262e"/><text x="320" y="305">10</text></a>
-        <a href="#p11"><circle cx="340" cy="90" r="12" fill="#b3262e"/><text x="340" y="95">11</text></a>
-        <a href="#p12"><circle cx="360" cy="125" r="12" fill="#b3262e"/><text x="360" y="130">12</text></a>
-      </g>
-    </svg>
-    <div class="note">⚠️ Es un <strong>esquema, no un plano a escala</strong>: el orden de la ruta y la zona de cada punto (noroeste, centro, sur, este…) son orientativos. Para ir a cada sitio usa el enlace de Google Maps de su tarjeta. Toca un número para saltar a su tarjeta.</div>
+    <h3>Mapa de la ruta</h3>
+    <div id="retiro-map" style="height:420px;border-radius:8px;border:1px solid var(--line);background:#eef4e6"></div>
+    <div class="note">Mapa real de OpenStreetMap con los puntos numerados y la ruta en línea roja. Toca un número para ver su nombre y saltar a su tarjeta. Necesita conexión. ⚠️ Las posiciones vienen de OpenStreetMap y son aproximadas: la Rosaleda está marcada en un árbol de dentro, la Montaña Artificial en su sala de exposiciones y <strong>La Cabaña es una estimación</strong>. El orden de la ruta es mío. Para ir a cada sitio usa el enlace de Google Maps de su tarjeta.</div>
   </div>
 
   <h2 style="font-size:16px;margin:24px 0 10px">Los puntos de la ruta</h2>
@@ -612,16 +593,7 @@
   </div>
 
   <div class="card" id="p5" style="scroll-margin-top:60px">
-    <h3>5 · La Cabaña (ajedrez y ajedrez gigante)</h3>
-    <span class="tag">Juegos · Biblioteca</span>
-    <div class="row"><span class="ic">📍</span><span>Paseo de Cuba, 6 (Asociación Amigos del Retiro)</span></div>
-    <div class="row"><span class="ic">🗺️</span><span><a href="https://www.google.com/maps/search/?api=1&query=La+Caba%C3%B1a+Asociaci%C3%B3n+Amigos+del+Retiro+Madrid">Ver en Google Maps</a></span></div>
-    <div class="row"><span class="ic">ℹ️</span><span>Mesas de ajedrez al aire libre, torneos y un <strong>tablero gigante de mármol de 3,20 × 3,20 m</strong> con piezas de teca. Su web dice que tiene también juegos de mesa y una biblioteca</span></div>
-    <div class="note">⚠️ Una fuente dice que hay que llevar tus propias piezas. Horario sin confirmar.</div>
-  </div>
-
-  <div class="card" id="p6" style="scroll-margin-top:60px">
-    <h3>6 · Palacio de Velázquez</h3>
+    <h3>5 · Palacio de Velázquez</h3>
     <span class="tag">Exposición · Gratis</span>
     <div class="row"><span class="ic">🗺️</span><span><a href="https://www.google.com/maps/search/?api=1&query=Palacio+de+Vel%C3%A1zquez+Parque+del+Retiro+Madrid">Ver en Google Maps</a></span></div>
     <div class="row"><span class="ic">ℹ️</span><span>Pabellón de ladrillo y cerámica del Reina Sofía con bóvedas de hierro y cristal. Exposición de Fernando Sánchez Castillo hasta el 8 de marzo de 2027</span></div>
@@ -629,12 +601,21 @@
     <div class="note">⚠️ <strong>Confirmar</strong> si abre el 1 y el 6 de enero y los martes: una fuente dice que el Palacio de Cristal cierra esos días y supongo que igual este.</div>
   </div>
 
-  <div class="card" id="p7" style="scroll-margin-top:60px">
-    <h3>7 · Palacio de Cristal (solo por fuera)</h3>
+  <div class="card" id="p6" style="scroll-margin-top:60px">
+    <h3>6 · Palacio de Cristal (solo por fuera)</h3>
     <span class="tag">Arquitectura del hierro · Cerrado por obras</span>
     <div class="row"><span class="ic">🗺️</span><span><a href="https://www.google.com/maps/search/?api=1&query=Palacio+de+Cristal+Parque+del+Retiro+Madrid">Ver en Google Maps</a></span></div>
     <div class="row"><span class="ic">ℹ️</span><span>De 1887, construido para la Exposición de Filipinas. Su interior está cerrado y lo cubre la lona <em>Fardo</em>, de Andrea Canepa</span></div>
     <div class="note">⚠️ La fecha de fin de la lona no coincide: el 1 de enero o el 7 de marzo de 2027. Aun así, el estanque con cipreses merece la vuelta. El reflejo clásico no se ve con la lona.</div>
+  </div>
+
+  <div class="card" id="p7" style="scroll-margin-top:60px">
+    <h3>7 · La Cabaña (ajedrez y ajedrez gigante)</h3>
+    <span class="tag">Juegos · Biblioteca</span>
+    <div class="row"><span class="ic">📍</span><span>Paseo de Cuba, 6 (Asociación Amigos del Retiro)</span></div>
+    <div class="row"><span class="ic">🗺️</span><span><a href="https://www.google.com/maps/search/?api=1&query=La+Caba%C3%B1a+Asociaci%C3%B3n+Amigos+del+Retiro+Madrid">Ver en Google Maps</a></span></div>
+    <div class="row"><span class="ic">ℹ️</span><span>Mesas de ajedrez al aire libre, torneos y un <strong>tablero gigante de mármol de 3,20 × 3,20 m</strong> con piezas de teca. Su web dice que tiene también juegos de mesa y una biblioteca</span></div>
+    <div class="note">⚠️ El marcador del mapa es <strong>aproximado</strong> (no encontré sus coordenadas): está junto al Palacio de Cristal, en el mismo paseo. Una fuente dice que hay que llevar tus propias piezas. Horario sin confirmar.</div>
   </div>
 
   <div class="card" id="p8" style="scroll-margin-top:60px">
@@ -1037,12 +1018,43 @@
 
 </main>
 
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
+  var retiroMap = null;
+  function initRetiroMap(){
+    var el = document.getElementById('retiro-map');
+    if (!el) return;
+    if (typeof L === 'undefined') { el.innerHTML = '<div class="empty">No se pudo cargar el mapa (sin conexión). Usa los enlaces de Google Maps de cada tarjeta.</div>'; return; }
+    if (retiroMap) { retiroMap.invalidateSize(); return; }
+    var pts = [
+      [1,'Puerta de Alcalá',40.41998,-3.68873],
+      [2,'Parterre y Ciprés Calvo',40.41530,-3.68740],
+      [3,'Paseo de las Estatuas',40.41672,-3.68674],
+      [4,'Estanque y Monumento a Alfonso XII',40.41731,-3.68307],
+      [5,'Palacio de Velázquez',40.41520,-3.68198],
+      [6,'Palacio de Cristal',40.41360,-3.68206],
+      [7,'La Cabaña (ubicación aproximada)',40.41400,-3.68270],
+      [8,'Fuente del Ángel Caído',40.41105,-3.68254],
+      [9,'Rosaleda y Biblioteca Popular',40.41102,-3.68087],
+      [10,'Jardines de Cecilio Rodríguez',40.41341,-3.67793],
+      [11,'Montaña Artificial',40.42112,-3.68056],
+      [12,'Casita del Pescador y ermita',40.42059,-3.68098]
+    ];
+    retiroMap = L.map('retiro-map', {scrollWheelZoom:false}).setView([40.4155,-3.6825], 16);
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom:19, attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(retiroMap);
+    L.polyline(pts.map(function(p){return [p[2],p[3]];}), {color:'#b3262e', weight:3, dashArray:'6 6'}).addTo(retiroMap);
+    pts.forEach(function(p){
+      var icon = L.divIcon({className:'', html:'<div class="pin">'+p[0]+'</div>', iconSize:[26,26], iconAnchor:[13,13]});
+      L.marker([p[2],p[3]], {icon:icon}).addTo(retiroMap)
+        .bindPopup('<strong>'+p[0]+' · '+p[1]+'</strong><br><a href="#p'+p[0]+'">Ver tarjeta</a>');
+    });
+  }
   var tabs = document.querySelectorAll('nav button');
   tabs.forEach(function(b){
     b.addEventListener('click', function(){
       tabs.forEach(function(t){ t.setAttribute('aria-selected', t === b ? 'true' : 'false'); });
       document.querySelectorAll('main section').forEach(function(s){ s.hidden = (s.id !== b.dataset.tab); });
+      if (b.dataset.tab === 'retiro') { setTimeout(initRetiroMap, 50); }
       window.scrollTo({top:0});
     });
   });
