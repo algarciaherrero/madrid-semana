@@ -37,6 +37,7 @@
   @media(max-width:560px){.two{grid-template-columns:1fr}}
   .note{margin-top:14px;padding:10px 12px;background:#fff7e0;border:1px solid #f0dca0;border-radius:6px;font-size:13px}
   .empty{color:var(--mut);font-size:14px;border:1px dashed var(--line);border-radius:8px;padding:18px;text-align:center}
+  .pin.alt2{background:#1f6fb2}
   .pin{background:#b3262e;color:#fff;border:2px solid #fff;border-radius:50%;width:26px;height:26px;line-height:22px;text-align:center;font-weight:bold;font-size:12px;box-shadow:0 1px 4px rgba(0,0,0,.4)}
 </style>
 </head>
@@ -557,7 +558,7 @@
   <div class="card">
     <h3>Mapa de la ruta</h3>
     <div id="retiro-map" style="height:420px;border-radius:8px;border:1px solid var(--line);background:#eef4e6"></div>
-    <div class="note">Mapa real de OpenStreetMap con los puntos numerados y la ruta en línea roja. Toca un número para ver su nombre y saltar a su tarjeta. Necesita conexión. ⚠️ Las posiciones vienen de OpenStreetMap y son aproximadas: la Rosaleda está marcada en un árbol de dentro, la Montaña Artificial en su sala de exposiciones y <strong>La Cabaña es una estimación</strong>. El orden de la ruta es mío. Para ir a cada sitio usa el enlace de Google Maps de su tarjeta.</div>
+    <div class="note">Mapa real de OpenStreetMap. Puntos <strong style="color:#b3262e">rojos</strong> (1–12) = la ruta, unidos por la línea. Puntos <strong style="color:#1f6fb2">azules</strong> (13–18) = otros rincones, sin ruta: por si pasas cerca. Toca un número para ver su nombre y saltar a su tarjeta o descripción. Necesita conexión. ⚠️ Las posiciones vienen de OpenStreetMap y son aproximadas: la Rosaleda está marcada en un árbol de dentro, la Montaña Artificial en su sala de exposiciones y <strong>La Cabaña es una estimación</strong>. El orden de la ruta es mío. Para ir a cada sitio usa el enlace de Google Maps de su tarjeta.</div>
   </div>
 
   <h2 style="font-size:16px;margin:24px 0 10px">Los puntos de la ruta</h2>
@@ -663,16 +664,23 @@
     </ul>
   </div>
 
-  <h2 style="font-size:16px;margin:24px 0 10px">Otros rincones (sin marcar en el esquema)</h2>
+  <h2 style="font-size:16px;margin:24px 0 10px">Otros rincones (puntos azules, fuera de la ruta)</h2>
   <div class="card">
+    <div class="sub" style="margin-top:0">Con marcador azul en el mapa, por si pasas cerca:</div>
     <ul>
-      <li><strong>Bosque del Recuerdo:</strong> <a href="https://www.google.com/maps/search/?api=1&amp;query=Bosque+del+Recuerdo+Parque+del+Retiro+Madrid">📍 Maps</a> 192 cipreses y olivos en memoria de las víctimas del 11M</li>
-      <li><strong>Teatro de Títeres</strong> <a href="https://www.google.com/maps/search/?api=1&amp;query=Teatro+de+T%C3%ADteres+del+Retiro+Madrid">📍 Maps</a> (Avenida de Méjico): función gratis casi todo el año, sobre todo en fin de semana. Para algunas hay que descargar la entrada antes</li>
-      <li><strong>Fuente de la Alcachofa</strong> <a href="https://www.google.com/maps/search/?api=1&amp;query=Fuente+de+la+Alcachofa+Parque+del+Retiro+Madrid">📍 Maps</a> (Ventura Rodríguez, 1781) y <strong>Fuente de los Galápagos</strong> <a href="https://www.google.com/maps/search/?api=1&amp;query=Fuente+de+los+Gal%C3%A1pagos+Parque+del+Retiro+Madrid">📍 Maps</a> (delfines, ranas y tortugas)</li>
-      <li><strong>Estanque de las Campanillas:</strong> <a href="https://www.google.com/maps/search/?api=1&amp;query=Estanque+de+las+Campanillas+Parque+del+Retiro+Madrid">📍 Maps</a> el otro estanque original, cerca del Parterre</li>
-      <li><strong>Gran Bonsai:</strong> <a href="https://www.google.com/maps/search/?api=1&amp;query=Gran+Bonsai+Parque+del+Retiro+Madrid">📍 Maps</a> un ciprés podado como un bonsai gigante</li>
+      <li id="o13" style="scroll-margin-top:60px"><strong>13 · Bosque del Recuerdo</strong> <a href="https://www.google.com/maps/search/?api=1&amp;query=Bosque+del+Recuerdo+Parque+del+Retiro+Madrid">📍 Maps</a>: 192 cipreses y olivos en memoria de las víctimas del 11M</li>
+      <li id="o14" style="scroll-margin-top:60px"><strong>14 · Teatro de Títeres</strong> <a href="https://www.google.com/maps/search/?api=1&amp;query=Teatro+de+T%C3%ADteres+del+Retiro+Madrid">📍 Maps</a> (Paseo de México): función gratis casi todo el año, sobre todo en fin de semana. Para algunas hay que descargar la entrada antes</li>
+      <li id="o15" style="scroll-margin-top:60px"><strong>15 · Fuente de la Alcachofa</strong> <a href="https://www.google.com/maps/search/?api=1&amp;query=Fuente+de+la+Alcachofa+Parque+del+Retiro+Madrid">📍 Maps</a>: de Ventura Rodríguez, 1781</li>
+      <li id="o16" style="scroll-margin-top:60px"><strong>16 · Fuente de los Galápagos</strong> <a href="https://www.google.com/maps/search/?api=1&amp;query=Fuente+de+los+Gal%C3%A1pagos+Parque+del+Retiro+Madrid">📍 Maps</a>: delfines, ranas y tortugas</li>
+      <li id="o17" style="scroll-margin-top:60px"><strong>17 · Estanque de las Campanillas</strong> <a href="https://www.google.com/maps/search/?api=1&amp;query=Estanque+de+las+Campanillas+Parque+del+Retiro+Madrid">📍 Maps</a>: el otro estanque original, cerca del Parterre. En OpenStreetMap figura como «Estanque Ochavado»; creo que es el mismo, pero <strong>confirmar</strong></li>
+      <li id="o18" style="scroll-margin-top:60px"><strong>18 · Real Observatorio de Madrid</strong> <a href="https://www.google.com/maps/search/?api=1&amp;query=Real+Observatorio+de+Madrid">📍 Maps</a>: al sur, junto a la puerta del Ángel Caído. Una fuente dice que se visita (horarios sin confirmar)</li>
+    </ul>
+    <div class="sub">Sin marcador (no encontré sus coordenadas):</div>
+    <ul>
+      <li><strong>Gran Bonsai</strong> <a href="https://www.google.com/maps/search/?api=1&amp;query=Gran+Bonsai+Parque+del+Retiro+Madrid">📍 Maps</a>: un ciprés podado como un bonsai gigante</li>
       <li><strong>Castillete</strong> <a href="https://www.google.com/maps/search/?api=1&amp;query=Castillete+Parque+del+Retiro+Madrid">📍 Maps</a> (puerta de Granada): cuatro torreones góticos que fueron de la Telegrafía Óptica</li>
       <li><strong>Jardín inglés</strong> <a href="https://www.google.com/maps/search/?api=1&amp;query=Jard%C3%ADn+ingl%C3%A9s+Puerta+de+Dante+Parque+del+Retiro+Madrid">📍 Maps</a> junto a la puerta de Dante, tranquilo y poco conocido</li>
+      <li><strong>Fuente Egipcia</strong> (junto a la Casita del Pescador, ver punto 12)</li>
       <li><strong>Leyenda del tesoro:</strong> Felipe IV habría mandado esconder uno que nunca se ha encontrado</li>
     </ul>
   </div>
@@ -1040,9 +1048,22 @@
       [11,'Montaña Artificial',40.42112,-3.68056],
       [12,'Casita del Pescador y ermita',40.42059,-3.68098]
     ];
+    var otros = [
+      [13,'Bosque del Recuerdo',40.41209,-3.68718],
+      [14,'Teatro de Títeres',40.41872,-3.68670],
+      [15,'Fuente de la Alcachofa',40.41542,-3.68422],
+      [16,'Fuente de los Galápagos',40.41862,-3.68548],
+      [17,'Estanque de las Campanillas (Ochavado)',40.41591,-3.68582],
+      [18,'Real Observatorio de Madrid',40.40834,-3.68732]
+    ];
     retiroMap = L.map('retiro-map', {scrollWheelZoom:false}).setView([40.4155,-3.6825], 16);
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom:19, attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(retiroMap);
     L.polyline(pts.map(function(p){return [p[2],p[3]];}), {color:'#b3262e', weight:3, dashArray:'6 6'}).addTo(retiroMap);
+    otros.forEach(function(p){
+      var icon = L.divIcon({className:'', html:'<div class="pin alt2">'+p[0]+'</div>', iconSize:[26,26], iconAnchor:[13,13]});
+      L.marker([p[2],p[3]], {icon:icon}).addTo(retiroMap)
+        .bindPopup('<strong>'+p[0]+' · '+p[1]+'</strong><br><a href="#o'+p[0]+'">Ver descripción</a>');
+    });
     pts.forEach(function(p){
       var icon = L.divIcon({className:'', html:'<div class="pin">'+p[0]+'</div>', iconSize:[26,26], iconAnchor:[13,13]});
       L.marker([p[2],p[3]], {icon:icon}).addTo(retiroMap)
